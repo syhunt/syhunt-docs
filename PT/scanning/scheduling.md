@@ -8,11 +8,11 @@
 ## Como agendar uma varredura
 
 1. [Habilite a interface web](../installation/web-ui.md#firststeps), caso ainda não tenha feito isso.
-2. Na interface web do Syhunt, clique em **New → Scheduled Scan**.<br>![](../images/scheduler_new.png)
+2. Na interface web do Syhunt, clique em **New → Scheduled Scan**.<br>![](../../images/scheduler_new.png)
 3. A tela **Schedule New** é aberta.
 4. Na aba **General**, informe um nome para a varredura agendada (por exemplo, `MyScan`), preencha os dados do alvo e escolha um método de varredura.
 5. Na aba **Report**, defina as opções de geração de relatório.
-6. Na aba **Schedule**, defina quando a varredura deve ser executada.<br>![](../images/scheduler_scheduletab.png)
+6. Na aba **Schedule**, defina quando a varredura deve ser executada.<br>![](../../images/scheduler_scheduletab.png)
 7. Clique em **Save**.
 8. Confirme que o novo agendamento aparece na lista de varreduras agendadas, em `https://127.0.0.1:8018/syhunt/?n=scanschedule`.
 
@@ -20,7 +20,7 @@
 
 **1. Crie um conector de e-mail**
 
-1. Clique em **Connectors** no menu superior da interface web.<br>![](../images/menu_connectors.png)
+1. Clique em **Connectors** no menu superior da interface web.<br>![](../../images/menu_connectors.png)
 2. Clique em **Add**. A tela **New Connector** é aberta.
 3. Informe um nome para o conector (por exemplo, `MyEmail`).
 4. Defina **Type** como **Email**.
@@ -37,7 +37,7 @@
 
 1. Abra **Scans** no menu superior e clique em **Scheduled Scans**.
 2. Clique na varredura agendada cujos relatórios devem ser enviados por e-mail. A janela de preferências dela é aberta.
-3. Na aba **Notifications**, selecione **Email the report when the scan is finished**.<br>![](../images/scheduler_emailtab.png)
+3. Na aba **Notifications**, selecione **Email the report when the scan is finished**.<br>![](../../images/scheduler_emailtab.png)
 4. Escolha seu conector de e-mail na lista (`MyEmail` na captura de tela acima).
 5. Clique em **Save**.
 

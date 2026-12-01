@@ -182,7 +182,7 @@ Recursos:
 
 ### Visualização da varredura em tempo real
 
-![](../images/code_scan2.png)
+![](../../images/code_scan2.png)
 
 A interface mostra em tempo real o status das varreduras de código em andamento, incluindo:
 
@@ -193,7 +193,7 @@ A interface mostra em tempo real o status das varreduras de código em andamento
 - o número de linhas analisadas;
 - a lista de vulnerabilidades encontradas.
 
-![](../images/javacodescan3.png)
+![](../../images/javacodescan3.png)
 
 Ela também destaca os pontos do código em que uma única correção resolveria várias das vulnerabilidades encontradas.
 
@@ -282,7 +282,7 @@ O Syhunt lida com sites grandes e complexos, com conteúdo gerado dinamicamente,
 
 ### Preferências de site
 
-![](../images/technologies_tab.png)
+![](../../images/technologies_tab.png)
 
 O Syhunt Dynamic permite criar perfis de varredura para os ativos, especificando:
 
@@ -296,7 +296,7 @@ O Syhunt Dynamic permite criar perfis de varredura para os ativos, especificando
 
 ### Visualização da varredura em tempo real
 
-![](../images/dynamic_scan.png)
+![](../../images/dynamic_scan.png)
 
 A interface mostra em tempo real o status das varreduras dinâmicas em andamento, incluindo:
 
@@ -316,7 +316,7 @@ A interface mostra em tempo real o status das varreduras dinâmicas em andamento
 
 ### Testes manuais e assistidos pelo navegador
 
-![](../images/liveheaders2.png)
+![](../../images/liveheaders2.png)
 
 O Syhunt Dynamic suporta testes manuais e assistidos pelo navegador. Desde a versão 7.2, isso é feito pela [extensão Syhunt Sandcat para navegador](../installation/install-windows.md#sandcat); as versões 7.1 e anteriores incluíam o navegador integrado Sandcat Browser. Os recursos incluem:
 
@@ -405,7 +405,7 @@ Consulte [Análise Forense de Logs](../scanning/forensic-log-analysis.md).
 
 ## E. Console de gerenciamento
 
-![](../images/webui_v7.1.1.png)
+![](../../images/webui_v7.1.1.png)
 
 O console de gerenciamento reúne as configurações dos módulos e os resultados das varreduras SAST, DAST e FAST. Ele:
 
@@ -456,7 +456,7 @@ As varreduras agendadas suportam:
 
 O console de gerenciamento permite visualizar e editar alertas de vulnerabilidades, incluindo alterar seu status e severidade e adicionar comentários.
 
-![](../images/hybrid_vulnerability_edit.png)
+![](../../images/hybrid_vulnerability_edit.png)
 
 Cada alerta inclui:
 
@@ -482,7 +482,7 @@ Cada alerta inclui:
 
 ### Relatórios e resultados
 
-![](../images/report2022b.png)
+![](../../images/report2022b.png)
 
 O Syhunt apresenta os resultados das varreduras e gera relatórios sobre as vulnerabilidades encontradas. Ele:
 

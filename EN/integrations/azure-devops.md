@@ -43,7 +43,7 @@ With the `collection:` form, Syhunt connects to the project collection at `https
 
 In the Syhunt Hybrid Web UI (or the Community GUI), click **New Scan**, select **Project URL** and enter the project's URL, as described in [Source Code Scanning](../scanning/code-scanning.md#code_begin). This works for Azure DevOps and TFS/TFVC projects as well as Git repositories hosted in Azure DevOps. You can also schedule code scans of project URLs with the [scan scheduler](../scanning/scheduling.md).
 
-![](../images/codescan_projecturl_azure.png)
+![](../../images/codescan_projecturl_azure.png)
 
 Syhunt asks for your Azure DevOps credentials before connecting, unless you've already authenticated.
 

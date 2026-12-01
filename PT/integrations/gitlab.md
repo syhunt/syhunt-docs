@@ -18,7 +18,7 @@
 
 Você pode iniciar varreduras do Syhunt a partir de um pipeline do GitLab CI, incluindo o Syhunt Dynamic, o Syhunt Code e o Syhunt Mobile no seu pipeline de entrega contínua e no painel de segurança, agendar varreduras e muito mais. Também pode configurar o GitLab como rastreador de issues no Syhunt, para que as vulnerabilidades sejam enviadas às Issues de um projeto.
 
-![](../images/integrations_glcidashboard2.png)
+![](../../images/integrations_glcidashboard2.png)
 
 O job a seguir faz a varredura do código-fonte do repositório, é reprovado se forem encontradas vulnerabilidades de risco médio ou alto, anexa um relatório em PDF aos artefatos do job e adiciona os resultados ao painel de segurança do GitLab:
 
@@ -56,7 +56,7 @@ O runner do Syhunt é um serviço de CI que recebe solicitações de varredura, 
 
 Volte à seção **Runners** no GitLab e atualize a página (F5). O `syhuntrunner` deve aparecer em **Runners activated for this project**:
 
-![](../images/integrations_glrunner.png)
+![](../../images/integrations_glrunner.png)
 
 O Syhunt já pode ser chamado a partir do seu pipeline de CI.
 
@@ -135,7 +135,7 @@ Os jobs de CI chamam as funções PowerShell do Syhunt. Consulte o guia de Power
 - [`Start-CodeScan`](powershell.md#codescan)
 - [Condições de aprovação/reprovação](powershell.md#pfcond)
 
-![](../images/integrations_glpassfail.png)
+![](../../images/integrations_glpassfail.png)
 
 <a id="advancedsettings"></a>
 
@@ -149,6 +149,6 @@ Para permitir que o runner processe vários jobs ao mesmo tempo, aumente o valor
 
 Com um rastreador de issues do GitLab configurado, você pode enviar uma vulnerabilidade a um projeto com um clique.
 
-![](../images/tracker_gitlab.png)
+![](../../images/tracker_gitlab.png)
 
 Consulte [Rastreadores de Issues: GitLab](issue-trackers.md#tracker_gitlab) para configurar o rastreador e [Enviando vulnerabilidades a um rastreador](issue-trackers.md#tracker_submit) para saber como enviar os resultados.

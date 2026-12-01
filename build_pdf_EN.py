@@ -4,7 +4,7 @@ Build a single PDF from the Syhunt documentation in the EN/ subfolder.
 
 The pages are taken in the order they are linked from README.md, grouped
 under README's "##" sections. Internal links between pages become links
-inside the PDF, images are embedded from images/, and the PDF gets a cover,
+inside the PDF, images are embedded from the shared images/ folder at the repo root, and the PDF gets a cover,
 a table of contents with page numbers, bookmarks and running headers.
 
 The PDF is written one level above the repository root (../), so it never

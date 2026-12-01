@@ -55,7 +55,7 @@ Prey Server is a portable Apache/PHP web server bundled with a set of intentiona
 4. Run `mysql\start.exe` to start the MySQL server.
 5. Open <http://127.0.0.1/syhunt/vulndemo> in your browser. You should see the welcome page:
 
-![](../images/preyserverwin_welcome.png)
+![](../../images/preyserverwin_welcome.png)
 
 ### Git for Windows
 
@@ -78,13 +78,13 @@ The Git-related test cases require [Git for Windows](https://gitforwindows.org/)
 
 **Expected result:** When the scan completes, the **Vulnerabilities** tab lists every test case, from 001 to 012.
 
-[![](../images/poctestplan_d1.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d1.png)
+[![](../../images/poctestplan_d1.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d1.png)
 
 **Steps:**
 
 1. Make sure Prey Server is running (see [Prey Server](#preyserver)).
-2. Open the Syhunt Hybrid home page, `https://127.0.0.1:8018/syhunt/`, and click Dynamic's **New Scan** button.<br>![](../images/dynamic_icon.png)
-3. Enter `http://127.0.0.1/syhunt/vulndemo` as the target URL.<br>![](../images/vulndemo_target.png)
+2. Open the Syhunt Hybrid home page, `https://127.0.0.1:8018/syhunt/`, and click Dynamic's **New Scan** button.<br>![](../../images/dynamic_icon.png)
+3. Enter `http://127.0.0.1/syhunt/vulndemo` as the target URL.<br>![](../../images/vulndemo_target.png)
 4. Select the **Application Scan (Default)** hunt method, which checks for all vulnerabilities using the recommended settings.
 5. Click **Start Scan**.
 
@@ -96,7 +96,7 @@ The Git-related test cases require [Git for Windows](https://gitforwindows.org/)
 
 **Expected result:** When the scan completes, the **Vulnerabilities** tab lists every test case, from 001 to 003.
 
-[![](../images/poctestplan_d2.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d2.png)
+[![](../../images/poctestplan_d2.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d2.png)
 
 **Steps:**
 
@@ -104,7 +104,7 @@ The Git-related test cases require [Git for Windows](https://gitforwindows.org/)
 2. Make sure the [Syhunt Sandcat](../installation/install-windows.md#sandcat) browser extension is enabled.
 3. In your browser, go to <http://127.0.0.1/syhunt/restricted>.
 4. Log in with username **test** and password **CUBPzjVy**.
-5. Click the Syhunt Sandcat icon in the browser toolbar, then **Scan This Site**.<br>![](../images/sandcat_scanthissite.png)
+5. Click the Syhunt Sandcat icon in the browser toolbar, then **Scan This Site**.<br>![](../../images/sandcat_scanthissite.png)
 6. A screen with a screenshot of the website and a green **Session Ready** message appears.
 7. Select the **Application Scan (Default)** hunt method.
 8. Click **Start Scan**.
@@ -117,15 +117,15 @@ The Git-related test cases require [Git for Windows](https://gitforwindows.org/)
 
 **Expected result:** When the scan completes, the results list every test case, from 001 to 003.
 
-[![](../images/poctestplan_d3.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d3.png)
+[![](../../images/poctestplan_d3.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d3.png)
 
 **Steps:**
 
 1. Make sure Prey Server is running (see [Prey Server](#preyserver)).
-2. Open `https://127.0.0.1:8018/syhunt/` and click Dynamic's **New Scan** button.<br>![](../images/dynamic_icon.png)
-3. Enter `http://127.0.0.1/syhunt/restricted_b` as the target URL.<br>![](../images/poctestplan_d3b.png)
+2. Open `https://127.0.0.1:8018/syhunt/` and click Dynamic's **New Scan** button.<br>![](../../images/dynamic_icon.png)
+3. Enter `http://127.0.0.1/syhunt/restricted_b` as the target URL.<br>![](../../images/poctestplan_d3b.png)
 4. Select the **Application Scan (Default)** hunt method.
-5. Click **Preferences**.<br>![](../images/poctestplan_d3c.png)
+5. Click **Preferences**.<br>![](../../images/poctestplan_d3c.png)
 6. On the **Authentication** tab, set **Authentication** to **Basic**.
 7. Enter username **test** and password **test**, then click **Save**.
 8. Click **Start Scan**.
@@ -138,12 +138,12 @@ The Git-related test cases require [Git for Windows](https://gitforwindows.org/)
 
 **Expected result:** When the scan completes, expanding the site tree in the left sidebar shows the site structure, including every test case from 001 to 009 under the `/passed/` directory.
 
-![](../images/spidertest_sitetree.png)
+![](../../images/spidertest_sitetree.png)
 
 **Steps:**
 
-1. Open `https://127.0.0.1:8018/syhunt/` and click Dynamic's **New Scan** button.<br>![](../images/dynamic_icon.png)
-2. Enter `http://test.syhunt.com/spider` as the target URL.<br>![](../images/spidertest_target.png)
+1. Open `https://127.0.0.1:8018/syhunt/` and click Dynamic's **New Scan** button.<br>![](../../images/dynamic_icon.png)
+2. Enter `http://test.syhunt.com/spider` as the target URL.<br>![](../../images/spidertest_target.png)
 3. Select the **Spider Only** hunt method.
 4. Click **Start Scan**.
 
@@ -155,7 +155,7 @@ The Git-related test cases require [Git for Windows](https://gitforwindows.org/)
 
 **Expected result:** The first scan takes about 4 minutes; the second takes about half that (around 2 minutes). After each scan, the results list every test case, from 001 to 012.
 
-[![](../images/poctestplan_d5.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d5.png)
+[![](../../images/poctestplan_d5.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d5.png)
 
 **Steps:**
 
@@ -170,7 +170,7 @@ The Git-related test cases require [Git for Windows](https://gitforwindows.org/)
 
 **Expected result:** When the scans complete, the **Vulnerabilities** tab of each scan lists every test case, from 001 to 012. The right sidebar shows the status of each scan, marked in red.
 
-[![](../images/poctestplan_d6.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d6.png)
+[![](../../images/poctestplan_d6.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d6.png)
 
 **Steps:**
 
@@ -190,7 +190,7 @@ The Git-related test cases require [Git for Windows](https://gitforwindows.org/)
 **Steps:**
 
 1. Download <https://github.com/syhunt/vulnphp/archive/master.zip> with your browser.
-2. Open the Syhunt Hybrid home page and click Code's **New Scan** button.<br>![](../images/code_icon.png)
+2. Open the Syhunt Hybrid home page and click Code's **New Scan** button.<br>![](../../images/code_icon.png)
 3. On the **File** tab, click **Choose File** and select the `master.zip` file you downloaded.
 4. Make sure the **Code Scan (Default)** hunt method is selected.
 5. Click **Start Scan**.
@@ -213,7 +213,7 @@ You can repeat this test with vulnerable samples in other languages (the number 
 
 **Steps:**
 
-1. Open the Syhunt Hybrid home page and click Code's **New Scan** button.<br>![](../images/code_icon.png)
+1. Open the Syhunt Hybrid home page and click Code's **New Scan** button.<br>![](../../images/code_icon.png)
 2. Enter `https://github.com/syhunt/vulnphp.git` as the project URL.
 3. Make sure the **Code Scan (Default)** hunt method is selected.
 4. Click **Start Scan**.
@@ -275,10 +275,10 @@ You can repeat this test with repositories in other languages (the number of tes
 
 1. Create a GitHub account if you don't have one, and create a test repository.
 2. Add a GitHub connector in Syhunt as described in [Issue Trackers](../integrations/issue-trackers.md).
-3. Open **Scans** from the menu.<br>![](../images/menu_scans.png)
+3. Open **Scans** from the menu.<br>![](../../images/menu_scans.png)
 4. Click a scan with status **Vulnerable** and switch to the **Vulnerabilities** tab.
 5. Select the vulnerability you want to send to GitHub.
-6. Click **Send To → *your connector name*** to submit it.<br>![](../images/trackers_sendto.png)
+6. Click **Send To → *your connector name*** to submit it.<br>![](../../images/trackers_sendto.png)
 
 <a id="N4"></a>
 
@@ -290,7 +290,7 @@ You can repeat this test with repositories in other languages (the number of tes
 
 **Steps:**
 
-1. Open **Scans** from the menu.<br>![](../images/menu_scans.png)
+1. Open **Scans** from the menu.<br>![](../../images/menu_scans.png)
 2. Right-click a scan with status **Vulnerable** and choose **Generate Report**.
 3. Select the **Complete** report template.
 4. Set **Format** to **XML ASM generic scanner format**.
@@ -306,11 +306,11 @@ You can repeat this test with repositories in other languages (the number of tes
 
 **Expected result:** After you click **Generate**, the browser lets you download the HTML report.
 
-![](../images/report.png)
+![](../../images/report.png)
 
 **Steps:**
 
-1. Open **Scans** from the menu.<br>![](../images/menu_scans.png)
+1. Open **Scans** from the menu.<br>![](../../images/menu_scans.png)
 2. Click a scan with status **Vulnerable**, switch to the **Vulnerabilities** tab and click **Export**.
 3. Select the **Standard** report template, if it isn't already selected.
 4. Select the **CVSS** sorting method, if it isn't already selected.
@@ -326,7 +326,7 @@ You can repeat this test with repositories in other languages (the number of tes
 
 **Steps:**
 
-1. Open **Scans** from the menu.<br>![](../images/menu_scans.png)
+1. Open **Scans** from the menu.<br>![](../../images/menu_scans.png)
 2. Click a scan with status **Vulnerable**, switch to the **Vulnerabilities** tab and click **Export**.
 3. Select the **Complete** report template.
 4. Select the **CVSS** sorting method, if it isn't already selected.
@@ -340,11 +340,11 @@ You can repeat this test with repositories in other languages (the number of tes
 
 **Expected result:** After you click **Download**, the browser lets you download the XML results file.
 
-![](../images/xmlexport.png)
+![](../../images/xmlexport.png)
 
 **Steps:**
 
-1. Open **Scans** from the menu.<br>![](../images/menu_scans.png)
+1. Open **Scans** from the menu.<br>![](../../images/menu_scans.png)
 2. Click a scan with status **Vulnerable**, switch to the **Vulnerabilities** tab and click **Export**.
 3. Select the **Complete** report template.
 4. Set the output format to **XML**.
@@ -358,11 +358,11 @@ You can repeat this test with repositories in other languages (the number of tes
 
 **Expected result:** The vulnerability edit screen opens. After you save your changes, any report you generate includes the edited information.
 
-![](../images/hybrid_vulnerability_edit.png)
+![](../../images/hybrid_vulnerability_edit.png)
 
 **Steps:**
 
-1. Open **Scans** from the menu.<br>![](../images/menu_scans.png)
+1. Open **Scans** from the menu.<br>![](../../images/menu_scans.png)
 2. Click a scan with status **Vulnerable** and go to the **Vulnerabilities** tab.
 3. Click a vulnerability. Its details screen opens.
 4. On the **Notes** tab, add some notes.
@@ -376,12 +376,12 @@ You can repeat this test with repositories in other languages (the number of tes
 
 **Expected result:** The generated report matches the comparison screen and lists test cases 007 to 009 as removed.
 
-[![](../images/poctestplan_r5.png)](https://www.syhunt.com/pub/screenshots/poctestplan/r5.png)
+[![](../../images/poctestplan_r5.png)](https://www.syhunt.com/pub/screenshots/poctestplan/r5.png)
 
 **Steps:**
 
 1. Follow the steps in [S1](#S1), but extract the archive to a folder and scan the folder.
 2. When the scan completes, delete test cases 007 to 009 from that folder.
 3. Scan the folder again.
-4. Open **Scans** from the menu.<br>![](../images/menu_scans.png)
-5. Select the two most recent scans and click **Compare** at the top of the screen.<br>![](../images/sesman_comparison2.png)
+4. Open **Scans** from the menu.<br>![](../../images/menu_scans.png)
+5. Select the two most recent scans and click **Compare** at the top of the screen.<br>![](../../images/sesman_comparison2.png)

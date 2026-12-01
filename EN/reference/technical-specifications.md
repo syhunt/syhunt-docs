@@ -182,7 +182,7 @@ Capabilities:
 
 ### Real-time scan view
 
-![](../images/code_scan2.png)
+![](../../images/code_scan2.png)
 
 The interface shows the status of running code scans in real time, including:
 
@@ -193,7 +193,7 @@ The interface shows the status of running code scans in real time, including:
 - number of lines analyzed;
 - the list of vulnerabilities found.
 
-![](../images/javacodescan3.png)
+![](../../images/javacodescan3.png)
 
 It also highlights the points in the code where a single fix would remediate several of the vulnerabilities found.
 
@@ -282,7 +282,7 @@ Syhunt handles large, complex websites with dynamically generated content and pr
 
 ### Site preferences
 
-![](../images/technologies_tab.png)
+![](../../images/technologies_tab.png)
 
 Syhunt Dynamic lets you create scan profiles for assets, specifying:
 
@@ -296,7 +296,7 @@ Syhunt Dynamic lets you create scan profiles for assets, specifying:
 
 ### Real-time scan view
 
-![](../images/dynamic_scan.png)
+![](../../images/dynamic_scan.png)
 
 The interface shows the status of running dynamic scans in real time, including:
 
@@ -316,7 +316,7 @@ The interface shows the status of running dynamic scans in real time, including:
 
 ### Manual and browser-assisted testing
 
-![](../images/liveheaders2.png)
+![](../../images/liveheaders2.png)
 
 Syhunt Dynamic supports manual and browser-assisted testing. Since version 7.2 this is done through the [Syhunt Sandcat browser extension](../installation/install-windows.md#sandcat); versions 7.1 and earlier included the built-in Sandcat Browser. Capabilities include:
 
@@ -405,7 +405,7 @@ See [Forensic Log Analysis](../scanning/forensic-log-analysis.md).
 
 ## E. Management console
 
-![](../images/webui_v7.1.1.png)
+![](../../images/webui_v7.1.1.png)
 
 The management console brings together module settings and the results of SAST, DAST and FAST scans. It:
 
@@ -456,7 +456,7 @@ Scheduled scans support:
 
 The management console lets you view and edit vulnerability alerts, including changing their status and severity and adding comments.
 
-![](../images/hybrid_vulnerability_edit.png)
+![](../../images/hybrid_vulnerability_edit.png)
 
 Each alert includes:
 
@@ -482,7 +482,7 @@ Each alert includes:
 
 ### Reporting and results
 
-![](../images/report2022b.png)
+![](../../images/report2022b.png)
 
 Syhunt presents scan results and generates reports on the vulnerabilities found. It:
 

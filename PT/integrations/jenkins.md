@@ -39,20 +39,20 @@ Lembre-se de que o Syhunt é licenciado por dispositivo: cada máquina agente pr
 
 Com as instalações principal (controlador) e agente do Jenkins implantadas e configuradas, disponibilize o agente para o controlador:
 
-1. No painel do Jenkins do controlador, clique em **Manage Jenkins** na barra lateral.<br>![](../images/jenkins_manage.png)
-2. Em **System Configuration**, clique em **Manage Nodes and Clouds**.<br>![](../images/jenkins_managenodes.png)
-3. Na tela **Nodes**, clique em **New Node** na barra lateral.<br>![](../images/jenkins_newnode.png)
-   1. Dê um nome ao nó.<br>![](../images/jenkins_nodename.png)
+1. No painel do Jenkins do controlador, clique em **Manage Jenkins** na barra lateral.<br>![](../../images/jenkins_manage.png)
+2. Em **System Configuration**, clique em **Manage Nodes and Clouds**.<br>![](../../images/jenkins_managenodes.png)
+3. Na tela **Nodes**, clique em **New Node** na barra lateral.<br>![](../../images/jenkins_newnode.png)
+   1. Dê um nome ao nó.<br>![](../../images/jenkins_nodename.png)
    2. Selecione **Permanent Agent** e clique em **OK**.
-   3. Defina **# of executors** como **2**.<br>![](../images/jenkins_labels.png)
+   3. Defina **# of executors** como **2**.<br>![](../../images/jenkins_labels.png)
    4. Defina **Remote root directory** como a pasta do Jenkins no agente: `/var/lib/jenkins` no Linux. No Windows, use a pasta `.jenkins`, normalmente `C:\Users\<seuusuário>\.jenkins` ou `C:\windows\system32\config\systemprofile\AppData\Local\Jenkins\.jenkins`; verifique qual delas existe no agente.
    5. Dê ao nó um rótulo que será usado depois para referenciá-lo, por exemplo `Syhunt`.
-   6. Mantenha **Usage** no valor padrão.<br>![](../images/jenkins_launchmethod.png)
+   6. Mantenha **Usage** no valor padrão.<br>![](../../images/jenkins_launchmethod.png)
    7. Defina **Launch method** como **Launch agents via SSH**.
    8. Informe o nome de host ou o endereço IP da máquina agente.
    9. Em **Credentials**, clique em **Add** e informe o usuário e a senha do usuário Jenkins do agente.
    10. Defina a **Host Key Verification Strategy**:
-       - Se você não tiver uma credencial SSH, use **Non verifying Verification Strategy**.<br>![](../images/jenkins_hostkey.png)
+       - Se você não tiver uma credencial SSH, use **Non verifying Verification Strategy**.<br>![](../../images/jenkins_hostkey.png)
        - Se você criou uma credencial SSH do Jenkins no agente, conforme a [documentação do Jenkins](https://www.jenkins.io/doc/book/using/using-agents/), use **Manually provided key Verification Strategy**. Recomenda-se usar uma estratégia de verificação para mais segurança, principalmente em produção.
    11. Mantenha **Availability** no valor padrão.
    12. Clique em **Save**.

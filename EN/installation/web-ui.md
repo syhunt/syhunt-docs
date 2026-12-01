@@ -20,7 +20,7 @@ Since version 7.1.6, Syhunt Hybrid includes a web user interface that can be ena
 
 The Web UI runs on OpenResty (NGINX + Lua). It hashes passwords with bcrypt at a high cost factor, generates session IDs securely and protects the login against brute-force attacks.
 
-![](../images/webui_chrome.png)
+![](../../images/webui_chrome.png)
 
 <a id="firststeps"></a>
 
@@ -29,18 +29,18 @@ The Web UI runs on OpenResty (NGINX + Lua). It hashes passwords with bcrypt at a
 1. Open a terminal or Command Prompt in the Syhunt CLI folder (the [default location depends on your OS](../integrations/command-line.md#intro)):
    - **Linux:** `cd ${HOME}/syhunt-hybrid/carbon/`
    - **macOS:** `cd "/Applications/Syhunt Hybrid/carbon"`
-   - **Windows:** open the Start menu and type `command`. Right-click **Command Prompt** and choose **Run as administrator**,<br>![](../images/prompt_runasadmin.png)<br>then run `cd /d "%ProgramFiles%\Syhunt Hybrid\"`.
+   - **Windows:** open the Start menu and type `command`. Right-click **Command Prompt** and choose **Run as administrator**,<br>![](../../images/prompt_runasadmin.png)<br>then run `cd /d "%ProgramFiles%\Syhunt Hybrid\"`.
 2. Set up the admin account. Run the following command, which generates and sets the admin password, and save the password it prints; you'll need it to log in:
    ```
    scancore -pwdgen:admin
    ```
-   ![](../images/prompt_pwdgen.png)
+   ![](../../images/prompt_pwdgen.png)
 3. Start the server:
    - **Linux or macOS:** run `syservicereg`, then `webui_utils --sslenable`. The Web UI service is installed and started.
-   - **Windows:** restart Windows (the Web UI starts at boot), or, to avoid rebooting, run `scansched -restart` as an administrator.<br>![](../images/prompt_schedrestart.png)
+   - **Windows:** restart Windows (the Web UI starts at boot), or, to avoid rebooting, run `scansched -restart` as an administrator.<br>![](../../images/prompt_schedrestart.png)
 4. Open the Web UI:
    1. In your browser, go to `https://127.0.0.1:8018/syhunt/`.
-   2. Enter the username `admin` and the generated password.<br>![](../images/prompt_login.png)
+   2. Enter the username `admin` and the generated password.<br>![](../../images/prompt_login.png)
    3. Click **Sign In**.
 
 ### Notes

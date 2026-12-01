@@ -140,7 +140,7 @@ Os passos do workflow chamam as funções PowerShell do Syhunt. Consulte o guia 
 - [Mais exemplos](powershell.md#examples)
 - [Condições de aprovação/reprovação](powershell.md#pfcond)
 
-![](../images/integrations_glpassfail.png)
+![](../../images/integrations_glpassfail.png)
 
 <a id="submitissues"></a>
 
@@ -148,6 +148,6 @@ Os passos do workflow chamam as funções PowerShell do Syhunt. Consulte o guia 
 
 Com um rastreador de issues do GitHub configurado, você pode enviar uma vulnerabilidade a um projeto com um clique.
 
-![](../images/tracker_github.png)
+![](../../images/tracker_github.png)
 
 Consulte [Rastreadores de Issues: GitHub](issue-trackers.md#tracker_github) para configurar o rastreador e [Enviando vulnerabilidades a um rastreador](issue-trackers.md#tracker_submit) para saber como enviar os resultados.

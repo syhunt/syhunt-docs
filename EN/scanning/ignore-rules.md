@@ -43,5 +43,5 @@ A rule starts with `rule:` followed by comma-separated `parameter=value` pairs. 
 
 To create rules that apply to every dynamic or code scan:
 
-1. Open the Connectors screen (![](../images/menu.png) **Menu → Connectors**) and add a connector of type **List** named `VULNIGNORE-DAST` (for dynamic scans) or `VULNIGNORE-SAST` (for code scans).
+1. Open the Connectors screen (![](../../images/menu.png) **Menu → Connectors**) and add a connector of type **List** named `VULNIGNORE-DAST` (for dynamic scans) or `VULNIGNORE-SAST` (for code scans).
 2. Click the connector in the list to add or edit its rules.

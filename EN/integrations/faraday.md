@@ -2,7 +2,7 @@
 
 > **Applies to:** Syhunt Hybrid 7.2
 
-![](../images/faraday_screenshot.png)
+![](../../images/faraday_screenshot.png)
 
 [Faraday](https://faradaysec.com/) lets teams manage their attack surface from a single place while automating and speeding up key steps of vulnerability management. It brings an otherwise overwhelming number of security tools and procedures together into one simple process.
 
@@ -12,7 +12,7 @@ Syhunt can connect to a Faraday server's API and submit SAST or DAST results aut
 
 **1. Create a Faraday connector**
 
-1. Click **Connectors** in the Web UI's top menu.<br>![](../images/menu_connectors.png)
+1. Click **Connectors** in the Web UI's top menu.<br>![](../../images/menu_connectors.png)
 2. Click **Add**. The **New Connector** screen opens.
 3. Enter a name for the connector (for example, `MyFaraday`).
 4. Set **Type** to **Faraday**.

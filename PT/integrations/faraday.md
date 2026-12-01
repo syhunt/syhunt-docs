@@ -2,7 +2,7 @@
 
 > **Aplica-se a:** Syhunt Hybrid 7.2
 
-![](../images/faraday_screenshot.png)
+![](../../images/faraday_screenshot.png)
 
 O [Faraday](https://faradaysec.com/) permite que as equipes gerenciem sua superfície de ataque em um único lugar, automatizando e acelerando etapas importantes da gestão de vulnerabilidades. Ele reúne uma quantidade de ferramentas e procedimentos de segurança que, de outra forma, seria difícil de administrar, em um processo único e simples.
 
@@ -12,7 +12,7 @@ O Syhunt pode se conectar à API de um servidor Faraday e enviar automaticamente
 
 **1. Crie um conector do Faraday**
 
-1. Clique em **Connectors** no menu superior da interface web.<br>![](../images/menu_connectors.png)
+1. Clique em **Connectors** no menu superior da interface web.<br>![](../../images/menu_connectors.png)
 2. Clique em **Add**. A tela **New Connector** é aberta.
 3. Informe um nome para o conector (por exemplo, `MyFaraday`).
 4. Defina **Type** como **Faraday**.

@@ -239,7 +239,7 @@ Para definir o idioma dos relatórios:
 scancore -prefset:hybrid.report.defaultlanguage -v:PT
 ```
 
-Também é possível defini-lo pela interface: ![](../images/menu.png) **Menu → Preferences → Other Hybrid Preferences**.
+Também é possível defini-lo pela interface: ![](../../images/menu.png) **Menu → Preferences → Other Hybrid Preferences**.
 
 <a id="repfmt"></a>
 

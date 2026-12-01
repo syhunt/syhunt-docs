@@ -67,11 +67,11 @@ Um *falso negativo* é uma vulnerabilidade que existe no site ou código alvo, m
 
 1. Abra a tela de sessões em **Menu → Past Sessions**.
 
-   ![](../images/pastsessions.jpg)
+   ![](../../images/pastsessions.jpg)
 
 2. Clique com o botão direito na sessão que deseja depurar e escolha **Debug → Export Full Data** para salvar o arquivo.
 
-   ![](../images/session_debuglog.png)
+   ![](../../images/session_debuglog.png)
 
 Isso cria um arquivo de depuração com a extensão `.sse`. Envie-o à Syhunt para análise.
 

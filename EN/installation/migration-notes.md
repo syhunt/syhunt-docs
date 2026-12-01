@@ -6,7 +6,7 @@ Read the notes for every version between your current release and the one you ar
 
 - **The classic desktop interface has been retired.** The desktop UI shown below is no longer included; it has been replaced by the redesigned Web UI.
 
-  ![](../images/screenshot-syhunthybridv6.png)
+  ![](../../images/screenshot-syhunthybridv6.png)
 
 - **Feature parity on Linux.** Features previously available only on Windows, such as Selenium-based authentication and the Deep AJAX crawler, are now available on Linux too.
 - **Forensic Scanner is CLI-only.** Use the `scanlog` command. A future update will let you view forensic scan results in the Web UI.
@@ -40,10 +40,10 @@ Up to version 6.9.6, Syhunt for Windows stored user data in `%AppData%\Local\Syh
 Before upgrading, export your preferences so you can import them afterwards:
 
 1. Launch Syhunt Hybrid 6.9.6 (or your older version).
-2. Choose ![](../images/menu.png) **Menu → Import & Export → Export Preferences**.
+2. Choose ![](../../images/menu.png) **Menu → Import & Export → Export Preferences**.
 3. Save the backup file somewhere easy to find, with a memorable name.
 4. Install Syhunt 6.9.7 or later.
-5. Choose ![](../images/menu.png) **Menu → Import & Export → Import Preferences**, select the backup file and click **Open**.
+5. Choose ![](../../images/menu.png) **Menu → Import & Export → Import Preferences**, select the backup file and click **Open**.
 6. All settings from the earlier installation, including scheduled scans, are now imported and active.
 
 ### *(Optional)* Migrating session history and output

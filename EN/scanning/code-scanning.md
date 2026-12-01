@@ -62,7 +62,7 @@ Syhunt's white-box scan (source code scan) uncovers many classes of application 
 Follow these steps to run a source code scan and generate a vulnerability report:
 
 1. [Enable the Web UI](../installation/web-ui.md#firststeps), if you haven't done so yet.
-2. In the Syhunt Web UI, click Code's **New Scan** button.<br>![](../images/code_icon.png)
+2. In the Syhunt Web UI, click Code's **New Scan** button.<br>![](../../images/code_icon.png)
 3. Enter the project URL, or the file to scan.
 4. *(Optional)* If you entered a project URL, you can also enter a branch name. If you leave it blank, the main branch is used.
 5. Select a scan method. We recommend **Application Code Scan (Default)**, which checks for all vulnerabilities using the recommended settings. The methods are explained in [Hunt Methods](hunt-methods.md).
@@ -70,7 +70,7 @@ Follow these steps to run a source code scan and generate a vulnerability report
 
 When the scan finishes, click **View Report** to open the results as an HTML report, or **Export** to download them in your preferred format.
 
-![](../images/code_genreport.png)
+![](../../images/code_genreport.png)
 
 <a id="cli"></a>
 
@@ -106,7 +106,7 @@ If you use another antivirus product, see its documentation for the equivalent s
 
 To suppress specific findings, create a `.vulnignore` file in the root of the repository or directory being scanned. Put one ignore ID or ignore rule per line.
 
-![](../images/code_vulnignore.png)
+![](../../images/code_vulnignore.png)
 
 Each vulnerability entry in a report ends with its ignore ID. Ignore IDs are the simplest and recommended way to suppress a finding. For broader scenarios, you can write [ignore rules](ignore-rules.md) instead.
 

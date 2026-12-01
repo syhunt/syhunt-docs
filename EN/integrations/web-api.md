@@ -24,7 +24,7 @@ Make sure the Syhunt API server is running and that you have an API key.
 - **Linux:** start the API server with `scancore -apisignal:start` and generate an API key with `scancore -apikeygen`.
 - **Windows:** in the Syhunt installation folder (usually `C:\Program Files\Syhunt Hybrid\`), open the `Server` subfolder and double-click the `nginx` executable to start the server. To get an API key, launch Syhunt Hybrid and choose **Help → View Web API Key**.
 
-  ![](../images/hybrid_viewwebapikey.png)
+  ![](../../images/hybrid_viewwebapikey.png)
 
 Then open `http://localhost:8017/` and check that you see the NGINX default page. The API is served at:
 

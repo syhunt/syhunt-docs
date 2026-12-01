@@ -2,7 +2,7 @@
 
 > **Aplica-se a:** Syhunt Hybrid 7.2
 
-![](../images/defectdojo_screenshot.png)
+![](../../images/defectdojo_screenshot.png)
 
 O [DefectDojo](https://www.defectdojo.org/) automatiza a gestão de vulnerabilidades de segurança de aplicações. Ele agiliza os testes de segurança com recursos como importação de resultados de terceiros, mesclagem e remoção de duplicatas, integração com o Jira, modelos, geração de relatórios e métricas de segurança.
 
@@ -12,7 +12,7 @@ Desde a versão 6.9.17, o Syhunt pode se conectar à API de um servidor DefectDo
 
 **1. Crie um conector do DefectDojo**
 
-1. Clique em **Connectors** no menu superior da interface web.<br>![](../images/menu_connectors.png)
+1. Clique em **Connectors** no menu superior da interface web.<br>![](../../images/menu_connectors.png)
 2. Clique em **Add**. A tela **New Connector** é aberta.
 3. Informe um nome para o conector (por exemplo, `MyDefectDojo`).
 4. Defina **Type** como **DefectDojo**.

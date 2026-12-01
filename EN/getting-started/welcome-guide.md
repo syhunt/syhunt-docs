@@ -8,7 +8,7 @@ Start with the four steps below, then read the rest of this guide.
 
 ### 1. Activate your license
 
-![](../images/icon_unlock.webp)
+![](../../images/icon_unlock.webp)
 
 **If you haven't activated your license yet, do it now so you can start using the Syhunt tools.**
 
@@ -21,7 +21,7 @@ If Syhunt doesn't ask for a key, a license is already active and must be replace
 
 ### 2. Subscribe to notifications
 
-![](../images/icon_notification.webp)
+![](../../images/icon_notification.webp)
 
 **Subscribe to the Customer Newsletter** to receive an email whenever product updates and enhancements become available. Updates can be downloaded and installed directly from the Syhunt website. Syhunt 6.8.4 and later also announce new releases in the Launcher and in reports.
 
@@ -29,7 +29,7 @@ If Syhunt doesn't ask for a key, a license is already active and must be replace
 
 ### 3. Follow the POC test plan
 
-![](../images/icon_check.webp)
+![](../../images/icon_check.webp)
 
 **We strongly recommend working through the [Syhunt Proof-of-Concept Test Plan](poc-test-plan.md).** It walks you through scans under a variety of conditions that simulate real-world use. By the end, you will be familiar with the key product features and integration options.
 
@@ -38,7 +38,7 @@ If Syhunt doesn't ask for a key, a license is already active and must be replace
 
 ### 4. Read the quick start guides
 
-![](../images/icon_docs.webp)
+![](../../images/icon_docs.webp)
 
 **Set aside time for you and your technical staff to read the quick start guides** and the other documents in this repository, and get familiar with the tools and features your organization plans to use.
 
@@ -47,7 +47,7 @@ If Syhunt doesn't ask for a key, a license is already active and must be replace
 
 ## Getting help
 
-![](../images/icon_support.webp)
+![](../../images/icon_support.webp)
 
 The [Syhunt Support area](https://www.syhunt.com/en/?n=Syhunt.Support) is the fastest way to find answers. If you have a question or run into a problem, [open a support ticket](../support/reporting-bugs.md#supportticketcreation). When reporting a false positive or any other issue, follow the [bug reporting guidelines](../support/reporting-bugs.md) for a faster resolution.
 

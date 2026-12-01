@@ -21,7 +21,7 @@
 
 O Syhunt Hybrid 7 é um scanner de segurança de aplicações multiplataforma de 64 bits. Ele roda no Windows, no macOS e em distribuições Linux como Ubuntu Desktop/Server, Debian e Fedora, praticamente sem esforço de configuração. O Syhunt Hybrid realiza testes de segurança de aplicações web e mobile (DAST e SAST) e se integra a diversos sistemas para integração e varredura contínuas.
 
-![](../images/dynamic_scan_linux.png)
+![](../../images/dynamic_scan_linux.png)
 
 <a id="versions"></a>
 

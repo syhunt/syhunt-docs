@@ -140,7 +140,7 @@ Workflow steps call the Syhunt PowerShell functions. See the PowerShell guide fo
 - [More examples](powershell.md#examples)
 - [Pass/fail conditions](powershell.md#pfcond)
 
-![](../images/integrations_glpassfail.png)
+![](../../images/integrations_glpassfail.png)
 
 <a id="submitissues"></a>
 
@@ -148,6 +148,6 @@ Workflow steps call the Syhunt PowerShell functions. See the PowerShell guide fo
 
 Once a GitHub issue tracker is configured, you can submit a vulnerability to a project with one click.
 
-![](../images/tracker_github.png)
+![](../../images/tracker_github.png)
 
 See [Issue Trackers: GitHub](issue-trackers.md#tracker_github) for how to set up the tracker, and [Submitting vulnerabilities to a tracker](issue-trackers.md#tracker_submit) for how to send findings.

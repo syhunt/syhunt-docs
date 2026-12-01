@@ -62,7 +62,7 @@ A varredura caixa-branca do Syhunt (varredura de código-fonte) revela muitas cl
 Siga estes passos para fazer uma varredura de código-fonte e gerar um relatório de vulnerabilidades:
 
 1. [Habilite a interface web](../installation/web-ui.md#firststeps), caso ainda não tenha feito isso.
-2. Na interface web do Syhunt, clique no botão **New Scan** do Code.<br>![](../images/code_icon.png)
+2. Na interface web do Syhunt, clique no botão **New Scan** do Code.<br>![](../../images/code_icon.png)
 3. Informe a URL do projeto ou o arquivo a ser verificado.
 4. *(Opcional)* Se informou a URL de um projeto, também pode informar o nome de um branch. Se deixar em branco, será usado o branch principal.
 5. Selecione um método de varredura. Recomendamos o **Application Code Scan (Default)**, que procura todas as vulnerabilidades usando as configurações recomendadas. Os métodos são explicados em [Métodos de Varredura](hunt-methods.md).
@@ -70,7 +70,7 @@ Siga estes passos para fazer uma varredura de código-fonte e gerar um relatóri
 
 Ao final da varredura, clique em **View Report** para abrir os resultados como relatório HTML, ou em **Export** para baixá-los no formato de sua preferência.
 
-![](../images/code_genreport.png)
+![](../../images/code_genreport.png)
 
 <a id="cli"></a>
 
@@ -106,7 +106,7 @@ Se você usa outro antivírus, consulte a documentação dele para encontrar a c
 
 Para suprimir resultados específicos, crie um arquivo `.vulnignore` na raiz do repositório ou da pasta verificada. Coloque um ID ou regra de exclusão por linha.
 
-![](../images/code_vulnignore.png)
+![](../../images/code_vulnignore.png)
 
 Cada vulnerabilidade de um relatório termina com seu ID de exclusão. Os IDs de exclusão são a forma mais simples e recomendada de suprimir um resultado. Para cenários mais amplos, você pode escrever [regras de exclusão](ignore-rules.md).
 

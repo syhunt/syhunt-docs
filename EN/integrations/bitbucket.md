@@ -161,7 +161,7 @@ pipelines:
 
 More Windows examples are in the [PowerShell guide](powershell.md#examples).
 
-![](../images/integrations_glpassfail.png)
+![](../../images/integrations_glpassfail.png)
 
 <a id="submitissues"></a>
 

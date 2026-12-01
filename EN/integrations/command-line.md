@@ -238,7 +238,7 @@ To set the report language:
 scancore -prefset:hybrid.report.defaultlanguage -v:EN
 ```
 
-You can also set it in the interface: ![](../images/menu.png) **Menu → Preferences → Other Hybrid Preferences**.
+You can also set it in the interface: ![](../../images/menu.png) **Menu → Preferences → Other Hybrid Preferences**.
 
 <a id="repfmt"></a>
 
