@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build a single PDF from the Syhunt documentation in this repository.
+Build a single PDF from the Syhunt documentation in the EN/ subfolder.
 
 The pages are taken in the order they are linked from README.md, grouped
 under README's "##" sections. Internal links between pages become links
@@ -43,8 +43,9 @@ import unicodedata
 VERSION = "7.2"
 PRODUCT = "Syhunt Hybrid"
 
-ROOT = os.path.dirname(os.path.abspath(__file__))       # repository root
-OUT_DIR = os.path.abspath(os.path.join(ROOT, ".."))       # one level down
+REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(REPO_ROOT, "EN")
+OUT_DIR = os.path.abspath(os.path.join(REPO_ROOT, ".."))
 README = os.path.join(ROOT, "README.md")
 
 STRINGS = {
