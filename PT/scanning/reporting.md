@@ -9,8 +9,8 @@
 
 Antes de salvar um relatório, você pode escolher o idioma e adicionar o logotipo da sua organização. As configurações valem para todos os relatórios gerados a partir de então.
 
-1. Clique em **Edit Report Preferences** na barra de ferramentas. A janela **Report Preferences** é aberta.<br>![](../images/report_customize.png)
-2. Informe a URL da imagem que contém o seu logotipo.<br>![](../images/report_customizelogo.png)
+1. Clique em **Edit Report Preferences** na barra de ferramentas. A janela **Report Preferences** é aberta.<br>![](../../images/report_customize.png)
+2. Informe a URL da imagem que contém o seu logotipo.<br>![](../../images/report_customizelogo.png)
 3. Escolha o idioma de saída.
 4. Clique em **OK** para salvar.
 

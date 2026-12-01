@@ -18,7 +18,7 @@
 
 You can launch Syhunt scans from a GitLab CI pipeline, bringing Syhunt Dynamic, Syhunt Code and Syhunt Mobile into your continuous delivery pipeline and security dashboard, scheduling scans and more. You can also set up GitLab as an issue tracker in Syhunt, so vulnerabilities can be submitted to a project's Issues.
 
-![](../images/integrations_glcidashboard2.png)
+![](../../images/integrations_glcidashboard2.png)
 
 The following job scans the repository's source code, fails if medium- or high-risk vulnerabilities are found, attaches a PDF report to the job's artifacts and adds the findings to GitLab's security dashboard:
 
@@ -56,7 +56,7 @@ The Syhunt runner is a CI service that receives scan requests, runs the scans an
 
 Go back to the **Runners** section in GitLab and refresh the page (F5). `syhuntrunner` should now appear under **Runners activated for this project**:
 
-![](../images/integrations_glrunner.png)
+![](../../images/integrations_glrunner.png)
 
 Syhunt can now be called from your CI pipeline.
 
@@ -135,7 +135,7 @@ CI jobs call the Syhunt PowerShell functions. See the PowerShell guide for all p
 - [`Start-CodeScan`](powershell.md#codescan)
 - [Pass/fail conditions](powershell.md#pfcond)
 
-![](../images/integrations_glpassfail.png)
+![](../../images/integrations_glpassfail.png)
 
 <a id="advancedsettings"></a>
 
@@ -149,6 +149,6 @@ To let the runner process several jobs at once, increase the `concurrent` value 
 
 Once a GitLab issue tracker is configured, you can submit a vulnerability to a project with one click.
 
-![](../images/tracker_gitlab.png)
+![](../../images/tracker_gitlab.png)
 
 See [Issue Trackers: GitLab](issue-trackers.md#tracker_gitlab) for how to set up the tracker, and [Submitting vulnerabilities to a tracker](issue-trackers.md#tracker_submit) for how to send findings.

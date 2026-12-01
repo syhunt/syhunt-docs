@@ -25,7 +25,7 @@ Syhunt Forensic reconstructs attack sessions from the logs of popular web server
 
 ## Running a forensic scan
 
-1. Launch Syhunt Hybrid and click the Syhunt Forensic icon, or **New Scan**, on the welcome page.<br>![](../images/forensic_icon.png)
+1. Launch Syhunt Hybrid and click the Syhunt Forensic icon, or **New Scan**, on the welcome page.<br>![](../../images/forensic_icon.png)
 2. Select the web server log file to analyze. This is usually a file with a `.log` extension, such as `access.log`, or a file whose name starts with `access_log` and has no extension.
 3. Wait for the scan to finish.
 
@@ -37,7 +37,7 @@ When the scan ends, the log gets one of these statuses:
 | 🟠 **Attack Attempts Found** | There are signs of possible attacks, but no confirmed breach. |
 | 🔴 **Breached** | There are signs of possible attacks **and** of a successful breach. |
 
-Click **Save Results** ![](../images/hybrid_save_icon.png) in the toolbar to save the list of attempted attacks.
+Click **Save Results** ![](../../images/hybrid_save_icon.png) in the toolbar to save the list of attempted attacks.
 
 ## Reconstructing an attacker's session
 
@@ -53,11 +53,11 @@ You can export the IP addresses identified as attackers and use the list to hard
 
 When the scan has finished, click the file icon shown below and choose **Save Attacker List**.
 
-![](../images/forensic_saveattackerlist.png)
+![](../../images/forensic_saveattackerlist.png)
 
 ## Excluding IP addresses from the analysis
 
-1. Click **Preferences**.<br>![](../images/forensic_preferencesbtn.png)
+1. Click **Preferences**.<br>![](../../images/forensic_preferencesbtn.png)
 2. Go to the **Exclusions** tab.
 3. Click **Source IPs**.
 4. Add the IP addresses to ignore, or import them from a file.

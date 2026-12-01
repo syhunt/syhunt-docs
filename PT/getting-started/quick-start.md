@@ -44,7 +44,7 @@ Scanners de aplicações web costumam ser vistos como antivírus: reativos e dep
 
 Se você discordar da severidade atribuída a uma vulnerabilidade relatada, pode definir uma nova severidade, que valerá para todas as varreduras futuras:
 
-1. Na interface web, abra a tela Connectors (![](../images/menu.png) **Menu → Connectors**).
+1. Na interface web, abra a tela Connectors (![](../../images/menu.png) **Menu → Connectors**).
 2. Adicione um conector do tipo **List** chamado `VULNSEVERITY`.
 3. Informe o ID único da verificação da vulnerabilidade, seguido de `=` e da nova severidade. Por exemplo: `C-1603660271-7241=low`
 4. Clique em **Add** para adicionar a entrada à lista.

@@ -66,13 +66,13 @@ O resultado é uma configuração de autenticação mais simples, mais segura e 
 
 ## Configurando e testando a autenticação
 
-1. Abra a tela **Targets** na interface web.<br>![](../images/menu_targets.png)
-2. Adicione a URL à lista de alvos, caso ainda não esteja nela.<br>![](../images/target_add.png)
-3. Abra o alvo e vá para a aba **Authentication**.<br>![](../images/target_auth_tab.png)
+1. Abra a tela **Targets** na interface web.<br>![](../../images/menu_targets.png)
+2. Adicione a URL à lista de alvos, caso ainda não esteja nela.<br>![](../../images/target_add.png)
+3. Abra o alvo e vá para a aba **Authentication**.<br>![](../../images/target_auth_tab.png)
 4. Selecione o método de autenticação.
 5. Informe as credenciais.
-6. Clique em **Run Test** para verificar se a autenticação funciona.<br>![](../images/webui_runtest_button.png)
-   - Em caso de sucesso, aparece a mensagem **Success** e uma captura da página após o login.<br>![](../images/target_auth_success.png)
+6. Clique em **Run Test** para verificar se a autenticação funciona.<br>![](../../images/webui_runtest_button.png)
+   - Em caso de sucesso, aparece a mensagem **Success** e uma captura da página após o login.<br>![](../../images/target_auth_success.png)
    - Em caso de falha, aparece a mensagem **Failed** e um log de depuração.
 
 Para instruções específicas de cada método, consulte [Recorder](#auth_recorder), [Selenium](#auth_selenium) ou [Login manual](#auth_manual).
@@ -89,14 +89,14 @@ Com o método **Recorder**, o Syhunt Dynamic faz login reproduzindo um login que
 **1. Grave o login**
 
 1. No Edge, no Chrome ou em outro navegador baseado no Chromium, acesse o site cuja varredura deseja fazer.
-2. Clique com o botão direito na página e escolha **Inspecionar** (no final do menu).<br>![](../images/recorder_inspect.png)
-3. Abra a aba **Recorder** (Gravador).<br>![](../images/recorder_inspectrecorder.png)
-4. Clique em **Create recording** (Criar gravação).<br>![](../images/recorder_create.png)
-5. Informe um nome para a gravação e clique no botão vermelho **Start recording** (Iniciar gravação).<br>![](../images/recorder_start.png)
+2. Clique com o botão direito na página e escolha **Inspecionar** (no final do menu).<br>![](../../images/recorder_inspect.png)
+3. Abra a aba **Recorder** (Gravador).<br>![](../../images/recorder_inspectrecorder.png)
+4. Clique em **Create recording** (Criar gravação).<br>![](../../images/recorder_create.png)
+5. Informe um nome para a gravação e clique no botão vermelho **Start recording** (Iniciar gravação).<br>![](../../images/recorder_start.png)
 6. Faça login normalmente.
-7. Ao terminar, clique em **End recording** (Encerrar gravação).<br>![](../images/recorder_end.png)
-8. Faça logout e clique em **Replay** (Repetir), no topo, para confirmar que a gravação é reproduzida corretamente.<br>![](../images/recorder_replay.png)
-9. Clique em **Show code** (Mostrar código), no lado direito da tela.<br>![](../images/recorder_showcode.png)
+7. Ao terminar, clique em **End recording** (Encerrar gravação).<br>![](../../images/recorder_end.png)
+8. Faça logout e clique em **Replay** (Repetir), no topo, para confirmar que a gravação é reproduzida corretamente.<br>![](../../images/recorder_replay.png)
+9. Clique em **Show code** (Mostrar código), no lado direito da tela.<br>![](../../images/recorder_showcode.png)
 10. Selecione o código JSON manualmente, clique com o botão direito sobre ele e escolha **Copiar**.
 
     > [!TIP]
@@ -104,12 +104,12 @@ Com o método **Recorder**, o Syhunt Dynamic faz login reproduzindo um login que
 
 **2. Adicione a gravação ao Syhunt**
 
-1. Abra a tela **Targets** na interface web.<br>![](../images/menu_targets.png)
-2. Adicione a URL de login à lista de alvos, caso ainda não esteja nela.<br>![](../images/target_add.png)
-3. Abra o alvo e vá para a aba **Authentication**.<br>![](../images/target_auth_tab.png)
+1. Abra a tela **Targets** na interface web.<br>![](../../images/menu_targets.png)
+2. Adicione a URL de login à lista de alvos, caso ainda não esteja nela.<br>![](../../images/target_add.png)
+3. Abra o alvo e vá para a aba **Authentication**.<br>![](../../images/target_auth_tab.png)
 4. Selecione **Recorder**.
-5. Cole o JSON no campo **Recorded Login Sequence**.<br>![](../images/recorder_jsonenter.png)
-6. Clique em **Run Test** para confirmar que o Syhunt consegue reproduzir a gravação.<br>![](../images/recorder_runtest.png)
+5. Cole o JSON no campo **Recorded Login Sequence**.<br>![](../../images/recorder_jsonenter.png)
+6. Clique em **Run Test** para confirmar que o Syhunt consegue reproduzir a gravação.<br>![](../../images/recorder_runtest.png)
 
 <a id="auth_manual"></a>
 
@@ -120,7 +120,7 @@ Com a extensão Syhunt Sandcat instalada no navegador (Edge, Chrome, Brave ou ou
 1. Certifique-se de que a extensão [Syhunt Sandcat](../installation/install-windows.md#sandcat) está instalada e habilitada.
 2. No navegador, acesse o site cuja varredura deseja fazer.
 3. Faça login com suas credenciais.
-4. Clique no ícone do Sandcat na barra de ferramentas do navegador e depois em **Scan This Site**.<br>![](../images/sandcat_scanthissite.png)
+4. Clique no ícone do Sandcat na barra de ferramentas do navegador e depois em **Scan This Site**.<br>![](../../images/sandcat_scanthissite.png)
 5. Uma nova tela é aberta. A mensagem verde **Session Ready** confirma que a sessão foi capturada.
 6. Clique em **Start Scan**.
 
@@ -132,8 +132,8 @@ A seção de detalhes da sessão no relatório informa se a sessão iniciada man
 
 **1. Configure o alvo**
 
-1. Abra **Targets** no menu superior.<br>![](../images/menu_targets.png)
-2. Adicione a URL à lista de alvos, caso ainda não esteja nela.<br>![](../images/target_add.png)
+1. Abra **Targets** no menu superior.<br>![](../../images/menu_targets.png)
+2. Adicione a URL à lista de alvos, caso ainda não esteja nela.<br>![](../../images/target_add.png)
 3. Clique na URL. A tela Target Preferences é aberta.
 4. Na aba **Authentication**, selecione **Selenium-Auto** ou **Selenium-JS**. O Selenium-Auto gera o script para você; o Selenium-JS executa um script escrito por você.
 5. Informe o usuário e a senha.
@@ -151,7 +151,7 @@ A seção de detalhes da sessão no relatório informa se a sessão iniciada man
 
 **2. Teste**
 
-1. Clique novamente na URL configurada e depois em **Run Test**.<br>![](../images/webui_runtest_button.png)
+1. Clique novamente na URL configurada e depois em **Run Test**.<br>![](../../images/webui_runtest_button.png)
 2. Se aparecer **Successful login** e uma captura da página após o login no topo da tela, a configuração está pronta para as próximas varreduras.
 3. Se continuar falhando após várias tentativas, ajuste seu script Selenium e tente novamente.
 
@@ -214,7 +214,7 @@ Por exemplo, este formulário tem um campo oculto extra e nomes fora do padrão:
 
 Para indicar ao Syhunt como preenchê-lo:
 
-1. Abra **Targets** no menu superior.<br>![](../images/menu_targets.png)
+1. Abra **Targets** no menu superior.<br>![](../../images/menu_targets.png)
 2. Clique na URL do alvo (ela já deve estar na lista). A tela Target Preferences é aberta.
 3. Na aba **Authentication**, clique em **Optional** para exibir as opções adicionais.
 4. Clique em **Custom Fields** e adicione estas linhas:
@@ -242,7 +242,7 @@ O Syhunt Dynamic detecta a maioria das páginas de logout e as evita durante o r
 
 Para aplicações com URLs de logout personalizadas ou mecanismos de logout incomuns, você pode listar as páginas de logout para que o rastreador as evite completamente:
 
-1. Abra a tela **Targets**.<br>![](../images/menu_targets.png)
+1. Abra a tela **Targets**.<br>![](../../images/menu_targets.png)
 2. Abra o alvo.
 3. Vá para a aba **Crawling**.
 4. Em **Exclusions**, clique em **Logout URLs** e adicione sua URL de logout, por exemplo `/getmeout.php`.

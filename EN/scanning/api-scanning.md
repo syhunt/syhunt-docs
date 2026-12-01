@@ -51,7 +51,7 @@ Because APIs are black boxes, Syhunt needs a specification to scan one: it provi
 
 1. ⚠️ Make sure you meet the [pre-scan requirements](#apiscanreq) and are authorized to scan the target API. Syhunt includes [safeguards](#safeguards) against scanning APIs outside your direct control.
 2. [Enable the Web UI](../installation/web-ui.md#firststeps), if you haven't done so yet.
-3. In the Web UI, click API's **New Scan** button.<br>![](../images/newscanbutton_api.png)
+3. In the Web UI, click API's **New Scan** button.<br>![](../../images/newscanbutton_api.png)
 4. Enter the URL of the API's specification, for example `http://mysite/api/openapi.json`. To try it out, use one of the [demo specifications](#demospecs).
 
    > [!NOTE]

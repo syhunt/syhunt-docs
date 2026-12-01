@@ -25,7 +25,7 @@ O Syhunt Forensic reconstrói sessões de ataque a partir dos logs dos servidore
 
 ## Fazendo uma varredura forense
 
-1. Abra o Syhunt Hybrid e clique no ícone do Syhunt Forensic, ou em **New Scan**, na página de boas-vindas.<br>![](../images/forensic_icon.png)
+1. Abra o Syhunt Hybrid e clique no ícone do Syhunt Forensic, ou em **New Scan**, na página de boas-vindas.<br>![](../../images/forensic_icon.png)
 2. Selecione o arquivo de log do servidor web a ser analisado. Normalmente é um arquivo com extensão `.log`, como `access.log`, ou um arquivo cujo nome começa com `access_log` e não tem extensão.
 3. Aguarde o fim da varredura.
 
@@ -37,7 +37,7 @@ Ao final da varredura, o log recebe um destes status:
 | 🟠 **Attack Attempts Found** | Há sinais de possíveis ataques, mas nenhuma invasão confirmada. |
 | 🔴 **Breached** | Há sinais de possíveis ataques **e** de uma invasão bem-sucedida. |
 
-Clique em **Save Results** ![](../images/hybrid_save_icon.png) na barra de ferramentas para salvar a lista de tentativas de ataque.
+Clique em **Save Results** ![](../../images/hybrid_save_icon.png) na barra de ferramentas para salvar a lista de tentativas de ataque.
 
 ## Reconstruindo a sessão de um atacante
 
@@ -53,11 +53,11 @@ Você pode exportar os endereços IP identificados como atacantes e usar a lista
 
 Ao final da varredura, clique no ícone de arquivo mostrado abaixo e escolha **Save Attacker List**.
 
-![](../images/forensic_saveattackerlist.png)
+![](../../images/forensic_saveattackerlist.png)
 
 ## Excluindo endereços IP da análise
 
-1. Clique em **Preferences**.<br>![](../images/forensic_preferencesbtn.png)
+1. Clique em **Preferences**.<br>![](../../images/forensic_preferencesbtn.png)
 2. Vá para a aba **Exclusions**.
 3. Clique em **Source IPs**.
 4. Adicione os endereços IP a serem ignorados ou importe-os de um arquivo.

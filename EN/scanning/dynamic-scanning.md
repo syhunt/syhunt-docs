@@ -33,15 +33,15 @@ Follow these steps to run a dynamic scan and generate a vulnerability report:
 
 1. ⚠️ Make sure you meet the [pre-scan requirements](#dynscanreq) and are authorized to scan the target.
 2. [Enable the Web UI](../installation/web-ui.md#firststeps), if you haven't done so yet.
-3. In the Syhunt Web UI, click Dynamic's **New Scan** button.<br>![](../images/dynamic_icon.png)
-4. Enter the URL of the website you want to scan.<br>![](../images/dynamic_targetdef.png)
+3. In the Syhunt Web UI, click Dynamic's **New Scan** button.<br>![](../../images/dynamic_icon.png)
+4. Enter the URL of the website you want to scan.<br>![](../../images/dynamic_targetdef.png)
 5. Select a scan method. We recommend **Application Scan (Default)**, which checks for all vulnerabilities using the recommended settings. The methods are explained in [Hunt Methods](hunt-methods.md).
 6. *(Optional)* Click **Preferences**. On the **Technologies** tab, select the technologies used by the target website. You can change other site-specific preferences on the same screen. Review the settings and click **Save**.
 7. Click **Start Scan**.
 
 When the scan finishes, click **View Report** to open the results as an HTML report, or **Export** to download them in your preferred format.
 
-![](../images/dynamic_genreport.png)
+![](../../images/dynamic_genreport.png)
 
 <a id="manuallogin"></a>
 
@@ -72,12 +72,12 @@ http://[2001:4860:0:2001::68]/index.php
 
 You can stop specific vulnerabilities from being reported by using ignore IDs or ignore rules:
 
-1. Open **Targets** in the menu<br>![](../images/menu_targets.png)<br>and click the target in the list.
+1. Open **Targets** in the menu<br>![](../../images/menu_targets.png)<br>and click the target in the list.
 2. Go to the **Manage** tab.
 3. In the **Exclusions** group, click **Vulnerabilities**.
 4. Type the ignore ID or rule and click **Add**.
 
-![](../images/dynamic_ignorelist.png)
+![](../../images/dynamic_ignorelist.png)
 
 Each vulnerability entry in a report ends with its ignore ID. Ignore IDs are the simplest and recommended way to suppress a finding. For broader scenarios, you can write [ignore rules](ignore-rules.md) instead.
 

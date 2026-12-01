@@ -43,5 +43,5 @@ Uma regra começa com `rule:` seguido de pares `parâmetro=valor` separados por 
 
 Para criar regras que valham para todas as varreduras dinâmicas ou de código:
 
-1. Abra a tela Connectors (![](../images/menu.png) **Menu → Connectors**) e adicione um conector do tipo **List** chamado `VULNIGNORE-DAST` (para varreduras dinâmicas) ou `VULNIGNORE-SAST` (para varreduras de código).
+1. Abra a tela Connectors (![](../../images/menu.png) **Menu → Connectors**) e adicione um conector do tipo **List** chamado `VULNIGNORE-DAST` (para varreduras dinâmicas) ou `VULNIGNORE-SAST` (para varreduras de código).
 2. Clique no conector na lista para adicionar ou editar suas regras.

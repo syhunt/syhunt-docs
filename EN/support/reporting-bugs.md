@@ -67,11 +67,11 @@ A *false negative* is a vulnerability that exists in the target website or codeb
 
 1. Open the sessions screen from **Menu → Past Sessions**.
 
-   ![](../images/pastsessions.jpg)
+   ![](../../images/pastsessions.jpg)
 
 2. Right-click the session you want to debug and choose **Debug → Export Full Data** to save the file.
 
-   ![](../images/session_debuglog.png)
+   ![](../../images/session_debuglog.png)
 
 This creates a debug file with the `.sse` extension. Send it to Syhunt for analysis.
 

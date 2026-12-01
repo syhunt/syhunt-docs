@@ -44,7 +44,7 @@ Web application scanners are often seen as being like antivirus software: reacti
 
 If you disagree with the severity assigned to a reported vulnerability, you can set a new severity that applies to all future scans:
 
-1. In the Web UI, open the Connectors screen (![](../images/menu.png) **Menu → Connectors**).
+1. In the Web UI, open the Connectors screen (![](../../images/menu.png) **Menu → Connectors**).
 2. Add a connector of type **List** named `VULNSEVERITY`.
 3. Enter the vulnerability's unique check ID, followed by `=` and the new severity. For example: `C-1603660271-7241=low`
 4. Click **Add** to add the entry to the list.

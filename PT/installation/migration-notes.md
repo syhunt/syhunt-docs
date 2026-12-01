@@ -6,7 +6,7 @@ Leia as notas de todas as versões entre a sua versão atual e a que você está
 
 - **A interface clássica de desktop foi descontinuada.** A interface de desktop mostrada abaixo não é mais incluída; ela foi substituída pela nova interface web.
 
-  ![](../images/screenshot-syhunthybridv6.png)
+  ![](../../images/screenshot-syhunthybridv6.png)
 
 - **Mesmos recursos no Linux.** Recursos antes disponíveis apenas no Windows, como a autenticação baseada em Selenium e o rastreador AJAX avançado, agora também estão disponíveis no Linux.
 - **O Forensic Scanner está disponível apenas pela CLI.** Use o comando `scanlog`. Uma atualização futura permitirá ver os resultados das varreduras forenses na interface web.
@@ -40,10 +40,10 @@ Até a versão 6.9.6, o Syhunt para Windows armazenava os dados do usuário em `
 Antes de atualizar, exporte suas preferências para poder importá-las depois:
 
 1. Abra o Syhunt Hybrid 6.9.6 (ou sua versão mais antiga).
-2. Escolha ![](../images/menu.png) **Menu → Import & Export → Export Preferences**.
+2. Escolha ![](../../images/menu.png) **Menu → Import & Export → Export Preferences**.
 3. Salve o arquivo de backup em um local fácil de encontrar, com um nome fácil de lembrar.
 4. Instale o Syhunt 6.9.7 ou posterior.
-5. Escolha ![](../images/menu.png) **Menu → Import & Export → Import Preferences**, selecione o arquivo de backup e clique em **Open**.
+5. Escolha ![](../../images/menu.png) **Menu → Import & Export → Import Preferences**, selecione o arquivo de backup e clique em **Open**.
 6. Todas as configurações da instalação anterior, incluindo as varreduras agendadas, estarão importadas e ativas.
 
 ### *(Opcional)* Migração do histórico e dos resultados de sessões

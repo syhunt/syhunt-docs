@@ -33,15 +33,15 @@ Siga estes passos para fazer uma varredura dinâmica e gerar um relatório de vu
 
 1. ⚠️ Certifique-se de atender aos [requisitos prévios](#dynscanreq) e de estar autorizado a fazer a varredura do alvo.
 2. [Habilite a interface web](../installation/web-ui.md#firststeps), caso ainda não tenha feito isso.
-3. Na interface web do Syhunt, clique no botão **New Scan** do Dynamic.<br>![](../images/dynamic_icon.png)
-4. Informe a URL do site cuja varredura deseja fazer.<br>![](../images/dynamic_targetdef.png)
+3. Na interface web do Syhunt, clique no botão **New Scan** do Dynamic.<br>![](../../images/dynamic_icon.png)
+4. Informe a URL do site cuja varredura deseja fazer.<br>![](../../images/dynamic_targetdef.png)
 5. Selecione um método de varredura. Recomendamos o **Application Scan (Default)**, que procura todas as vulnerabilidades usando as configurações recomendadas. Os métodos são explicados em [Métodos de Varredura](hunt-methods.md).
 6. *(Opcional)* Clique em **Preferences**. Na aba **Technologies**, selecione as tecnologias usadas pelo site alvo. Na mesma tela, você pode alterar outras preferências específicas do site. Revise as configurações e clique em **Save**.
 7. Clique em **Start Scan**.
 
 Ao final da varredura, clique em **View Report** para abrir os resultados como relatório HTML, ou em **Export** para baixá-los no formato de sua preferência.
 
-![](../images/dynamic_genreport.png)
+![](../../images/dynamic_genreport.png)
 
 <a id="manuallogin"></a>
 
@@ -72,12 +72,12 @@ http://[2001:4860:0:2001::68]/index.php
 
 Você pode impedir que vulnerabilidades específicas sejam relatadas usando IDs de exclusão (ignore IDs) ou regras de exclusão:
 
-1. Abra **Targets** no menu<br>![](../images/menu_targets.png)<br>e clique no alvo na lista.
+1. Abra **Targets** no menu<br>![](../../images/menu_targets.png)<br>e clique no alvo na lista.
 2. Vá para a aba **Manage**.
 3. No grupo **Exclusions**, clique em **Vulnerabilities**.
 4. Digite o ID ou a regra de exclusão e clique em **Add**.
 
-![](../images/dynamic_ignorelist.png)
+![](../../images/dynamic_ignorelist.png)
 
 Cada vulnerabilidade de um relatório termina com seu ID de exclusão. Os IDs de exclusão são a forma mais simples e recomendada de suprimir um resultado. Para cenários mais amplos, você pode escrever [regras de exclusão](ignore-rules.md).
 

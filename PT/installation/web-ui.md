@@ -20,7 +20,7 @@ Desde a versão 7.1.6, o Syhunt Hybrid inclui uma interface web que pode ser hab
 
 A interface web roda sobre o OpenResty (NGINX + Lua). Ela armazena as senhas com hash bcrypt de alto custo, gera IDs de sessão de forma segura e protege o login contra ataques de força bruta.
 
-![](../images/webui_chrome.png)
+![](../../images/webui_chrome.png)
 
 <a id="firststeps"></a>
 
@@ -29,18 +29,18 @@ A interface web roda sobre o OpenResty (NGINX + Lua). Ela armazena as senhas com
 1. Abra um terminal ou Prompt de Comando na pasta da CLI do Syhunt (o [local padrão depende do sistema operacional](../integrations/command-line.md#intro)):
    - **Linux:** `cd ${HOME}/syhunt-hybrid/carbon/`
    - **macOS:** `cd "/Applications/Syhunt Hybrid/carbon"`
-   - **Windows:** abra o menu Iniciar e digite `command`. Clique com o botão direito em **Prompt de Comando** e escolha **Executar como administrador**,<br>![](../images/prompt_runasadmin.png)<br>depois execute `cd /d "%ProgramFiles%\Syhunt Hybrid\"`.
+   - **Windows:** abra o menu Iniciar e digite `command`. Clique com o botão direito em **Prompt de Comando** e escolha **Executar como administrador**,<br>![](../../images/prompt_runasadmin.png)<br>depois execute `cd /d "%ProgramFiles%\Syhunt Hybrid\"`.
 2. Configure a conta de administrador. Execute o comando a seguir, que gera e define a senha do administrador, e guarde a senha exibida; você precisará dela para fazer login:
    ```
    scancore -pwdgen:admin
    ```
-   ![](../images/prompt_pwdgen.png)
+   ![](../../images/prompt_pwdgen.png)
 3. Inicie o servidor:
    - **Linux ou macOS:** execute `syservicereg` e depois `webui_utils --sslenable`. O serviço da interface web é instalado e iniciado.
-   - **Windows:** reinicie o Windows (a interface web é iniciada junto com o sistema) ou, para evitar a reinicialização, execute `scansched -restart` como administrador.<br>![](../images/prompt_schedrestart.png)
+   - **Windows:** reinicie o Windows (a interface web é iniciada junto com o sistema) ou, para evitar a reinicialização, execute `scansched -restart` como administrador.<br>![](../../images/prompt_schedrestart.png)
 4. Abra a interface web:
    1. No navegador, acesse `https://127.0.0.1:8018/syhunt/`.
-   2. Informe o usuário `admin` e a senha gerada.<br>![](../images/prompt_login.png)
+   2. Informe o usuário `admin` e a senha gerada.<br>![](../../images/prompt_login.png)
    3. Clique em **Sign In**.
 
 ### Observações

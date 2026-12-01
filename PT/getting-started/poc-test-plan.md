@@ -55,7 +55,7 @@ O Prey Server é um servidor web Apache/PHP portátil que inclui um conjunto de 
 4. Execute `mysql\start.exe` para iniciar o servidor MySQL.
 5. Abra <http://127.0.0.1/syhunt/vulndemo> no navegador. Você verá a página de boas-vindas:
 
-![](../images/preyserverwin_welcome.png)
+![](../../images/preyserverwin_welcome.png)
 
 ### Git for Windows
 
@@ -78,13 +78,13 @@ Os casos de teste relacionados ao Git exigem o [Git for Windows](https://gitforw
 
 **Resultado esperado:** ao final da varredura, a aba **Vulnerabilities** lista todos os casos de teste, de 001 a 012.
 
-[![](../images/poctestplan_d1.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d1.png)
+[![](../../images/poctestplan_d1.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d1.png)
 
 **Passos:**
 
 1. Certifique-se de que o Prey Server está em execução (consulte [Prey Server](#preyserver)).
-2. Abra a página inicial do Syhunt Hybrid, `https://127.0.0.1:8018/syhunt/`, e clique no botão **New Scan** do Dynamic.<br>![](../images/dynamic_icon.png)
-3. Informe `http://127.0.0.1/syhunt/vulndemo` como URL alvo.<br>![](../images/vulndemo_target.png)
+2. Abra a página inicial do Syhunt Hybrid, `https://127.0.0.1:8018/syhunt/`, e clique no botão **New Scan** do Dynamic.<br>![](../../images/dynamic_icon.png)
+3. Informe `http://127.0.0.1/syhunt/vulndemo` como URL alvo.<br>![](../../images/vulndemo_target.png)
 4. Selecione o método de varredura **Application Scan (Default)**, que procura todas as vulnerabilidades usando as configurações recomendadas.
 5. Clique em **Start Scan**.
 
@@ -96,7 +96,7 @@ Os casos de teste relacionados ao Git exigem o [Git for Windows](https://gitforw
 
 **Resultado esperado:** ao final da varredura, a aba **Vulnerabilities** lista todos os casos de teste, de 001 a 003.
 
-[![](../images/poctestplan_d2.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d2.png)
+[![](../../images/poctestplan_d2.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d2.png)
 
 **Passos:**
 
@@ -104,7 +104,7 @@ Os casos de teste relacionados ao Git exigem o [Git for Windows](https://gitforw
 2. Certifique-se de que a extensão de navegador [Syhunt Sandcat](../installation/install-windows.md#sandcat) está habilitada.
 3. No navegador, acesse <http://127.0.0.1/syhunt/restricted>.
 4. Faça login com o usuário **test** e a senha **CUBPzjVy**.
-5. Clique no ícone do Syhunt Sandcat na barra de ferramentas do navegador e depois em **Scan This Site**.<br>![](../images/sandcat_scanthissite.png)
+5. Clique no ícone do Syhunt Sandcat na barra de ferramentas do navegador e depois em **Scan This Site**.<br>![](../../images/sandcat_scanthissite.png)
 6. Aparece uma tela com uma captura do site e a mensagem verde **Session Ready**.
 7. Selecione o método de varredura **Application Scan (Default)**.
 8. Clique em **Start Scan**.
@@ -117,15 +117,15 @@ Os casos de teste relacionados ao Git exigem o [Git for Windows](https://gitforw
 
 **Resultado esperado:** ao final da varredura, os resultados listam todos os casos de teste, de 001 a 003.
 
-[![](../images/poctestplan_d3.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d3.png)
+[![](../../images/poctestplan_d3.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d3.png)
 
 **Passos:**
 
 1. Certifique-se de que o Prey Server está em execução (consulte [Prey Server](#preyserver)).
-2. Abra `https://127.0.0.1:8018/syhunt/` e clique no botão **New Scan** do Dynamic.<br>![](../images/dynamic_icon.png)
-3. Informe `http://127.0.0.1/syhunt/restricted_b` como URL alvo.<br>![](../images/poctestplan_d3b.png)
+2. Abra `https://127.0.0.1:8018/syhunt/` e clique no botão **New Scan** do Dynamic.<br>![](../../images/dynamic_icon.png)
+3. Informe `http://127.0.0.1/syhunt/restricted_b` como URL alvo.<br>![](../../images/poctestplan_d3b.png)
 4. Selecione o método de varredura **Application Scan (Default)**.
-5. Clique em **Preferences**.<br>![](../images/poctestplan_d3c.png)
+5. Clique em **Preferences**.<br>![](../../images/poctestplan_d3c.png)
 6. Na aba **Authentication**, defina **Authentication** como **Basic**.
 7. Informe o usuário **test** e a senha **test** e clique em **Save**.
 8. Clique em **Start Scan**.
@@ -138,12 +138,12 @@ Os casos de teste relacionados ao Git exigem o [Git for Windows](https://gitforw
 
 **Resultado esperado:** ao final da varredura, ao expandir a árvore do site na barra lateral esquerda, aparece a estrutura do site, incluindo todos os casos de teste de 001 a 009 no diretório `/passed/`.
 
-![](../images/spidertest_sitetree.png)
+![](../../images/spidertest_sitetree.png)
 
 **Passos:**
 
-1. Abra `https://127.0.0.1:8018/syhunt/` e clique no botão **New Scan** do Dynamic.<br>![](../images/dynamic_icon.png)
-2. Informe `http://test.syhunt.com/spider` como URL alvo.<br>![](../images/spidertest_target.png)
+1. Abra `https://127.0.0.1:8018/syhunt/` e clique no botão **New Scan** do Dynamic.<br>![](../../images/dynamic_icon.png)
+2. Informe `http://test.syhunt.com/spider` como URL alvo.<br>![](../../images/spidertest_target.png)
 3. Selecione o método de varredura **Spider Only**.
 4. Clique em **Start Scan**.
 
@@ -155,7 +155,7 @@ Os casos de teste relacionados ao Git exigem o [Git for Windows](https://gitforw
 
 **Resultado esperado:** a primeira varredura leva cerca de 4 minutos; a segunda, cerca de metade disso (em torno de 2 minutos). Após cada varredura, os resultados listam todos os casos de teste, de 001 a 012.
 
-[![](../images/poctestplan_d5.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d5.png)
+[![](../../images/poctestplan_d5.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d5.png)
 
 **Passos:**
 
@@ -170,7 +170,7 @@ Os casos de teste relacionados ao Git exigem o [Git for Windows](https://gitforw
 
 **Resultado esperado:** ao final das varreduras, a aba **Vulnerabilities** de cada uma lista todos os casos de teste, de 001 a 012. A barra lateral direita mostra o status de cada varredura, marcado em vermelho.
 
-[![](../images/poctestplan_d6.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d6.png)
+[![](../../images/poctestplan_d6.png)](https://www.syhunt.com/pub/screenshots/poctestplan/d6.png)
 
 **Passos:**
 
@@ -190,7 +190,7 @@ Os casos de teste relacionados ao Git exigem o [Git for Windows](https://gitforw
 **Passos:**
 
 1. Baixe <https://github.com/syhunt/vulnphp/archive/master.zip> pelo navegador.
-2. Abra a página inicial do Syhunt Hybrid e clique no botão **New Scan** do Code.<br>![](../images/code_icon.png)
+2. Abra a página inicial do Syhunt Hybrid e clique no botão **New Scan** do Code.<br>![](../../images/code_icon.png)
 3. Na aba **File**, clique em **Choose File** e selecione o arquivo `master.zip` baixado.
 4. Certifique-se de que o método de varredura **Code Scan (Default)** está selecionado.
 5. Clique em **Start Scan**.
@@ -213,7 +213,7 @@ Você pode repetir este teste com amostras vulneráveis em outras linguagens (o 
 
 **Passos:**
 
-1. Abra a página inicial do Syhunt Hybrid e clique no botão **New Scan** do Code.<br>![](../images/code_icon.png)
+1. Abra a página inicial do Syhunt Hybrid e clique no botão **New Scan** do Code.<br>![](../../images/code_icon.png)
 2. Informe `https://github.com/syhunt/vulnphp.git` como URL do projeto.
 3. Certifique-se de que o método de varredura **Code Scan (Default)** está selecionado.
 4. Clique em **Start Scan**.
@@ -275,10 +275,10 @@ Você pode repetir este teste com repositórios em outras linguagens (o número 
 
 1. Crie uma conta no GitHub, se ainda não tiver, e crie um repositório de teste.
 2. Adicione um conector do GitHub no Syhunt, conforme descrito em [Rastreadores de Issues](../integrations/issue-trackers.md).
-3. Abra **Scans** no menu.<br>![](../images/menu_scans.png)
+3. Abra **Scans** no menu.<br>![](../../images/menu_scans.png)
 4. Clique em uma varredura com status **Vulnerable** e vá para a aba **Vulnerabilities**.
 5. Selecione a vulnerabilidade que deseja enviar ao GitHub.
-6. Clique em **Send To → *nome do seu conector*** para enviá-la.<br>![](../images/trackers_sendto.png)
+6. Clique em **Send To → *nome do seu conector*** para enviá-la.<br>![](../../images/trackers_sendto.png)
 
 <a id="N4"></a>
 
@@ -290,7 +290,7 @@ Você pode repetir este teste com repositórios em outras linguagens (o número 
 
 **Passos:**
 
-1. Abra **Scans** no menu.<br>![](../images/menu_scans.png)
+1. Abra **Scans** no menu.<br>![](../../images/menu_scans.png)
 2. Clique com o botão direito em uma varredura com status **Vulnerable** e escolha **Generate Report**.
 3. Selecione o modelo de relatório **Complete**.
 4. Defina **Format** como **XML ASM generic scanner format**.
@@ -306,11 +306,11 @@ Você pode repetir este teste com repositórios em outras linguagens (o número 
 
 **Resultado esperado:** depois de clicar em **Generate**, o navegador permite baixar o relatório HTML.
 
-![](../images/report.png)
+![](../../images/report.png)
 
 **Passos:**
 
-1. Abra **Scans** no menu.<br>![](../images/menu_scans.png)
+1. Abra **Scans** no menu.<br>![](../../images/menu_scans.png)
 2. Clique em uma varredura com status **Vulnerable**, vá para a aba **Vulnerabilities** e clique em **Export**.
 3. Selecione o modelo de relatório **Standard**, se ainda não estiver selecionado.
 4. Selecione o método de ordenação **CVSS**, se ainda não estiver selecionado.
@@ -326,7 +326,7 @@ Você pode repetir este teste com repositórios em outras linguagens (o número 
 
 **Passos:**
 
-1. Abra **Scans** no menu.<br>![](../images/menu_scans.png)
+1. Abra **Scans** no menu.<br>![](../../images/menu_scans.png)
 2. Clique em uma varredura com status **Vulnerable**, vá para a aba **Vulnerabilities** e clique em **Export**.
 3. Selecione o modelo de relatório **Complete**.
 4. Selecione o método de ordenação **CVSS**, se ainda não estiver selecionado.
@@ -340,11 +340,11 @@ Você pode repetir este teste com repositórios em outras linguagens (o número 
 
 **Resultado esperado:** depois de clicar em **Download**, o navegador permite baixar o arquivo XML de resultados.
 
-![](../images/xmlexport.png)
+![](../../images/xmlexport.png)
 
 **Passos:**
 
-1. Abra **Scans** no menu.<br>![](../images/menu_scans.png)
+1. Abra **Scans** no menu.<br>![](../../images/menu_scans.png)
 2. Clique em uma varredura com status **Vulnerable**, vá para a aba **Vulnerabilities** e clique em **Export**.
 3. Selecione o modelo de relatório **Complete**.
 4. Defina o formato de saída como **XML**.
@@ -358,11 +358,11 @@ Você pode repetir este teste com repositórios em outras linguagens (o número 
 
 **Resultado esperado:** a tela de edição da vulnerabilidade é aberta. Depois de salvar as alterações, todo relatório gerado inclui as informações editadas.
 
-![](../images/hybrid_vulnerability_edit.png)
+![](../../images/hybrid_vulnerability_edit.png)
 
 **Passos:**
 
-1. Abra **Scans** no menu.<br>![](../images/menu_scans.png)
+1. Abra **Scans** no menu.<br>![](../../images/menu_scans.png)
 2. Clique em uma varredura com status **Vulnerable** e vá para a aba **Vulnerabilities**.
 3. Clique em uma vulnerabilidade. A tela de detalhes é aberta.
 4. Na aba **Notes**, adicione algumas observações.
@@ -376,12 +376,12 @@ Você pode repetir este teste com repositórios em outras linguagens (o número 
 
 **Resultado esperado:** o relatório gerado corresponde à tela de comparação e lista os casos de teste 007 a 009 como removidos.
 
-[![](../images/poctestplan_r5.png)](https://www.syhunt.com/pub/screenshots/poctestplan/r5.png)
+[![](../../images/poctestplan_r5.png)](https://www.syhunt.com/pub/screenshots/poctestplan/r5.png)
 
 **Passos:**
 
 1. Siga os passos de [S1](#S1), mas extraia o arquivo para uma pasta e faça a varredura dessa pasta.
 2. Ao final da varredura, exclua os casos de teste 007 a 009 dessa pasta.
 3. Faça uma nova varredura da pasta.
-4. Abra **Scans** no menu.<br>![](../images/menu_scans.png)
-5. Selecione as duas varreduras mais recentes e clique em **Compare**, no topo da tela.<br>![](../images/sesman_comparison2.png)
+4. Abra **Scans** no menu.<br>![](../../images/menu_scans.png)
+5. Selecione as duas varreduras mais recentes e clique em **Compare**, no topo da tela.<br>![](../../images/sesman_comparison2.png)

@@ -39,20 +39,20 @@ Remember that Syhunt is licensed per device: each agent machine needs its own li
 
 Once both the main (controller) and agent Jenkins installations are deployed and set up, make the agent available to the controller:
 
-1. On the controller's Jenkins dashboard, click **Manage Jenkins** in the sidebar.<br>![](../images/jenkins_manage.png)
-2. Under **System Configuration**, click **Manage Nodes and Clouds**.<br>![](../images/jenkins_managenodes.png)
-3. On the **Nodes** screen, click **New Node** in the sidebar.<br>![](../images/jenkins_newnode.png)
-   1. Name the node.<br>![](../images/jenkins_nodename.png)
+1. On the controller's Jenkins dashboard, click **Manage Jenkins** in the sidebar.<br>![](../../images/jenkins_manage.png)
+2. Under **System Configuration**, click **Manage Nodes and Clouds**.<br>![](../../images/jenkins_managenodes.png)
+3. On the **Nodes** screen, click **New Node** in the sidebar.<br>![](../../images/jenkins_newnode.png)
+   1. Name the node.<br>![](../../images/jenkins_nodename.png)
    2. Select **Permanent Agent** and click **OK**.
-   3. Set **# of executors** to **2**.<br>![](../images/jenkins_labels.png)
+   3. Set **# of executors** to **2**.<br>![](../../images/jenkins_labels.png)
    4. Set **Remote root directory** to the Jenkins directory on the agent: `/var/lib/jenkins` on Linux. On Windows, use the `.jenkins` directory, usually `C:\Users\<youruser>\.jenkins` or `C:\windows\system32\config\systemprofile\AppData\Local\Jenkins\.jenkins`; check which one exists on the agent.
    5. Give the node a label you'll use to refer to it later, for example `Syhunt`.
-   6. Leave **Usage** at its default.<br>![](../images/jenkins_launchmethod.png)
+   6. Leave **Usage** at its default.<br>![](../../images/jenkins_launchmethod.png)
    7. Set **Launch method** to **Launch agents via SSH**.
    8. Enter the agent machine's host name or IP address.
    9. Under **Credentials**, click **Add** and enter the username and password of the agent's Jenkins user.
    10. Set the **Host Key Verification Strategy**:
-       - If you don't have an SSH credential, use **Non verifying Verification Strategy**.<br>![](../images/jenkins_hostkey.png)
+       - If you don't have an SSH credential, use **Non verifying Verification Strategy**.<br>![](../../images/jenkins_hostkey.png)
        - If you created a Jenkins SSH credential on the agent, as described in the [Jenkins documentation](https://www.jenkins.io/doc/book/using/using-agents/), use **Manually provided key Verification Strategy**. Using a verification strategy is recommended for better security, especially in production.
    11. Leave **Availability** at its default.
    12. Click **Save**.

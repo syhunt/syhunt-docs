@@ -51,7 +51,7 @@ Como as APIs são caixas-pretas, o Syhunt precisa de uma especificação para fa
 
 1. ⚠️ Certifique-se de atender aos [requisitos prévios](#apiscanreq) e de estar autorizado a fazer a varredura da API alvo. O Syhunt inclui [proteções](#safeguards) contra a varredura de APIs fora do seu controle direto.
 2. [Habilite a interface web](../installation/web-ui.md#firststeps), caso ainda não tenha feito isso.
-3. Na interface web, clique no botão **New Scan** da API.<br>![](../images/newscanbutton_api.png)
+3. Na interface web, clique no botão **New Scan** da API.<br>![](../../images/newscanbutton_api.png)
 4. Informe a URL da especificação da API, por exemplo `http://mysite/api/openapi.json`. Para experimentar, use uma das [especificações de demonstração](#demospecs).
 
    > [!NOTE]

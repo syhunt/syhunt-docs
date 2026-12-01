@@ -4,7 +4,7 @@
 
 Você pode executar varreduras do Syhunt a partir de scripts PowerShell, o que facilita incluir o Syhunt Dynamic, o Syhunt Code e o Syhunt Mobile no seu pipeline de entrega contínua e em outras automações. O instalador do Syhunt Hybrid adiciona um **módulo PowerShell do Syhunt** no Windows, com funções para iniciar varreduras, obter relatórios e resultados e realizar testes de aprovação/reprovação.
 
-![](../images/integrations_powershell.png)
+![](../../images/integrations_powershell.png)
 
 ## Adicionando o Syhunt a um script
 

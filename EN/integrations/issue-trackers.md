@@ -30,15 +30,15 @@ Once an issue tracker is configured in Syhunt, you can submit vulnerabilities to
 
 **2. Add a GitHub tracker:**
 
-1. Open **Connectors** in the Web UI.<br>![](../images/menu_connectors.png)
-2. Click **Add**.<br>![](../images/connector_add.png)
+1. Open **Connectors** in the Web UI.<br>![](../../images/menu_connectors.png)
+2. Click **Add**.<br>![](../../images/connector_add.png)
 3. Enter a name for the tracker (for example, `MyProjectName`).
 4. Set the type to **GitHub**.
 5. Click **Create**, then **Close**.
 6. Click the new tracker in the list. Its preferences screen opens.
 7. Enter the GitHub project in the format `owner/repo`.
 8. Enter your personal access token and click **Save**.
-9. Open the tracker again and click **Run Test**.<br>![](../images/webui_runtest_button.png)
+9. Open the tracker again and click **Run Test**.<br>![](../../images/webui_runtest_button.png)
 
 If everything is set up correctly, a test issue is created at `https://github.com/<owner>/<repo>/issues`. Otherwise, an error message suggests what to fix.
 
@@ -62,8 +62,8 @@ If everything is set up correctly, a test issue is created at `https://github.co
 
 **2. Add a GitLab tracker:**
 
-1. Open **Connectors** in the Web UI.<br>![](../images/menu_connectors.png)
-2. Click **Add**.<br>![](../images/connector_add.png)
+1. Open **Connectors** in the Web UI.<br>![](../../images/menu_connectors.png)
+2. Click **Add**.<br>![](../../images/connector_add.png)
 3. Enter a name for the tracker (for example, `MyProjectName`).
 4. Set the type to **GitLab**.
 5. Click **Create**, then **Close**.
@@ -71,7 +71,7 @@ If everything is set up correctly, a test issue is created at `https://github.co
 7. Enter the GitLab project in the format `owner/repo`.
 8. Enter the GitLab server URL, for example `https://gitlab.com/` or your own server's URL.
 9. Enter your personal access token and click **Save**.
-10. Open the tracker again and click **Run Test**.<br>![](../images/webui_runtest_button.png)
+10. Open the tracker again and click **Run Test**.<br>![](../../images/webui_runtest_button.png)
 
 If everything is set up correctly, a test issue is created at `https://<gitlab_server>/<owner>/<repo>/issues`. Otherwise, an error message suggests what to fix.
 
@@ -80,8 +80,8 @@ If everything is set up correctly, a test issue is created at `https://<gitlab_s
 
 ## Jira
 
-1. Open **Connectors** in the Web UI.<br>![](../images/menu_connectors.png)
-2. Click **Add**.<br>![](../images/connector_add.png)
+1. Open **Connectors** in the Web UI.<br>![](../../images/menu_connectors.png)
+2. Click **Add**.<br>![](../../images/connector_add.png)
 3. Enter a name for the tracker (for example, `MyProjectName`).
 4. Set the type to **JIRA**.
 5. Click **Create**, then **Close**.
@@ -90,7 +90,7 @@ If everything is set up correctly, a test issue is created at `https://<gitlab_s
 8. Enter the Jira server URL, for example `http://<IP>:8080/`.
 9. If you don't want the default issue type, enter a valid issue type name.
 10. Enter your Jira credentials (username and password) and click **Save**.
-11. Open the tracker again and click **Run Test**.<br>![](../images/webui_runtest_button.png)
+11. Open the tracker again and click **Run Test**.<br>![](../../images/webui_runtest_button.png)
 
 If everything is set up correctly, a test issue is created in your Jira project. Otherwise, an error message suggests what to fix.
 
@@ -101,7 +101,7 @@ If everything is set up correctly, a test issue is created in your Jira project.
 1. Open the **Vulnerabilities** tab of a running scan, or open **Scans**, click a scan in the list and go to its **Vulnerabilities** tab.
 2. Select one or more vulnerabilities, click **Send To** and choose the tracker.
 
-   ![](../images/trackers_sendto.png)
+   ![](../../images/trackers_sendto.png)
 
 Syhunt can also send a summary of the vulnerabilities found to a tracker automatically:
 

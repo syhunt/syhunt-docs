@@ -24,7 +24,7 @@ Certifique-se de que o servidor da API do Syhunt está em execução e de que vo
 - **Linux:** inicie o servidor da API com `scancore -apisignal:start` e gere uma chave de API com `scancore -apikeygen`.
 - **Windows:** na pasta de instalação do Syhunt (normalmente `C:\Program Files\Syhunt Hybrid\`), abra a subpasta `Server` e clique duas vezes no executável `nginx` para iniciar o servidor. Para obter uma chave de API, abra o Syhunt Hybrid e escolha **Help → View Web API Key**.
 
-  ![](../images/hybrid_viewwebapikey.png)
+  ![](../../images/hybrid_viewwebapikey.png)
 
 Em seguida, abra `http://localhost:8017/` e verifique se aparece a página padrão do NGINX. A API fica disponível em:
 

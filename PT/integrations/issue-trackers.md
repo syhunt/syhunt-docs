@@ -30,15 +30,15 @@ Com um rastreador de issues configurado no Syhunt, você pode enviar vulnerabili
 
 **2. Adicione um rastreador do GitHub:**
 
-1. Abra **Connectors** na interface web.<br>![](../images/menu_connectors.png)
-2. Clique em **Add**.<br>![](../images/connector_add.png)
+1. Abra **Connectors** na interface web.<br>![](../../images/menu_connectors.png)
+2. Clique em **Add**.<br>![](../../images/connector_add.png)
 3. Informe um nome para o rastreador (por exemplo, `MyProjectName`).
 4. Defina o tipo como **GitHub**.
 5. Clique em **Create** e depois em **Close**.
 6. Clique no novo rastreador na lista. A tela de preferências dele é aberta.
 7. Informe o projeto do GitHub no formato `owner/repo`.
 8. Informe seu token de acesso pessoal e clique em **Save**.
-9. Abra o rastreador novamente e clique em **Run Test**.<br>![](../images/webui_runtest_button.png)
+9. Abra o rastreador novamente e clique em **Run Test**.<br>![](../../images/webui_runtest_button.png)
 
 Se tudo estiver configurado corretamente, uma issue de teste é criada em `https://github.com/<owner>/<repo>/issues`. Caso contrário, uma mensagem de erro indica o que corrigir.
 
@@ -62,8 +62,8 @@ Se tudo estiver configurado corretamente, uma issue de teste é criada em `https
 
 **2. Adicione um rastreador do GitLab:**
 
-1. Abra **Connectors** na interface web.<br>![](../images/menu_connectors.png)
-2. Clique em **Add**.<br>![](../images/connector_add.png)
+1. Abra **Connectors** na interface web.<br>![](../../images/menu_connectors.png)
+2. Clique em **Add**.<br>![](../../images/connector_add.png)
 3. Informe um nome para o rastreador (por exemplo, `MyProjectName`).
 4. Defina o tipo como **GitLab**.
 5. Clique em **Create** e depois em **Close**.
@@ -71,7 +71,7 @@ Se tudo estiver configurado corretamente, uma issue de teste é criada em `https
 7. Informe o projeto do GitLab no formato `owner/repo`.
 8. Informe a URL do servidor GitLab, por exemplo `https://gitlab.com/` ou a URL do seu próprio servidor.
 9. Informe seu token de acesso pessoal e clique em **Save**.
-10. Abra o rastreador novamente e clique em **Run Test**.<br>![](../images/webui_runtest_button.png)
+10. Abra o rastreador novamente e clique em **Run Test**.<br>![](../../images/webui_runtest_button.png)
 
 Se tudo estiver configurado corretamente, uma issue de teste é criada em `https://<servidor_gitlab>/<owner>/<repo>/issues`. Caso contrário, uma mensagem de erro indica o que corrigir.
 
@@ -80,8 +80,8 @@ Se tudo estiver configurado corretamente, uma issue de teste é criada em `https
 
 ## Jira
 
-1. Abra **Connectors** na interface web.<br>![](../images/menu_connectors.png)
-2. Clique em **Add**.<br>![](../images/connector_add.png)
+1. Abra **Connectors** na interface web.<br>![](../../images/menu_connectors.png)
+2. Clique em **Add**.<br>![](../../images/connector_add.png)
 3. Informe um nome para o rastreador (por exemplo, `MyProjectName`).
 4. Defina o tipo como **JIRA**.
 5. Clique em **Create** e depois em **Close**.
@@ -90,7 +90,7 @@ Se tudo estiver configurado corretamente, uma issue de teste é criada em `https
 8. Informe a URL do servidor Jira, por exemplo `http://<IP>:8080/`.
 9. Se não quiser o tipo de issue padrão, informe um nome de tipo de issue válido.
 10. Informe suas credenciais do Jira (usuário e senha) e clique em **Save**.
-11. Abra o rastreador novamente e clique em **Run Test**.<br>![](../images/webui_runtest_button.png)
+11. Abra o rastreador novamente e clique em **Run Test**.<br>![](../../images/webui_runtest_button.png)
 
 Se tudo estiver configurado corretamente, uma issue de teste é criada no seu projeto Jira. Caso contrário, uma mensagem de erro indica o que corrigir.
 
@@ -101,7 +101,7 @@ Se tudo estiver configurado corretamente, uma issue de teste é criada no seu pr
 1. Abra a aba **Vulnerabilities** de uma varredura em andamento, ou abra **Scans**, clique em uma varredura na lista e vá para a aba **Vulnerabilities** dela.
 2. Selecione uma ou mais vulnerabilidades, clique em **Send To** e escolha o rastreador.
 
-   ![](../images/trackers_sendto.png)
+   ![](../../images/trackers_sendto.png)
 
 O Syhunt também pode enviar automaticamente a um rastreador um resumo das vulnerabilidades encontradas:
 

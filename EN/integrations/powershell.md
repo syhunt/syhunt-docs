@@ -4,7 +4,7 @@
 
 You can run Syhunt scans from PowerShell scripts, which makes it easy to bring Syhunt Dynamic, Syhunt Code and Syhunt Mobile into your continuous delivery pipeline and other automation. The Syhunt Hybrid installer adds a **Syhunt PowerShell module** on Windows, with functions to start scans, retrieve reports and results, and perform pass/fail testing.
 
-![](../images/integrations_powershell.png)
+![](../../images/integrations_powershell.png)
 
 ## Adding Syhunt to a script
 

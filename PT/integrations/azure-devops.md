@@ -43,7 +43,7 @@ Com o formato `collection:`, o Syhunt se conecta à coleção de projetos em `ht
 
 Na interface web do Syhunt Hybrid (ou na interface gráfica do Community), clique em **New Scan**, selecione **Project URL** e informe a URL do projeto, conforme descrito em [Varredura de Código-Fonte](../scanning/code-scanning.md#code_begin). Isso funciona para projetos Azure DevOps e TFS/TFVC, bem como para repositórios Git hospedados no Azure DevOps. Você também pode agendar varreduras de código de URLs de projeto com o [agendador de varreduras](../scanning/scheduling.md).
 
-![](../images/codescan_projecturl_azure.png)
+![](../../images/codescan_projecturl_azure.png)
 
 O Syhunt pede suas credenciais do Azure DevOps antes de se conectar, a menos que você já tenha se autenticado.
 
