@@ -1,10 +1,10 @@
-# Modos de engine
+# Modos de motor
 
 ## Visão geral
 
-Syhunt 7.3 representa um marco importante na evolução do produto. É a primeira versão a introduzir engines de análise baseadas em IA executadas localmente, em conjunto com a engine determinística clássica, oferecendo novos modos de análise: Symbiotic AI, Deep AI Audit, Pure AI e Augmented. Juntas, essas inovações definem a próxima geração do Syhunt Hybrid: Syhunt Hybrid NX.
+Syhunt 7.3 representa um marco importante na evolução do produto. É a primeira versão a introduzir motores de análise baseados em IA executados localmente, em conjunto com o motor determinístico clássico, oferecendo novos modos de análise: Symbiotic AI, Deep AI Audit, Pure AI e Augmented. Juntas, essas inovações definem a próxima geração do Syhunt Hybrid: Syhunt Hybrid NX.
 
-Cada modo de engine ativa uma combinação específica de engines de análise, oferecendo diferentes níveis de profundidade de análise, requisitos computacionais e detecção de vulnerabilidades assistida por IA.
+Cada modo de motor ativa uma combinação específica de motores de análise, oferecendo diferentes níveis de profundidade de análise, requisitos computacionais e detecção de vulnerabilidades assistida por IA.
 
 Toda análise baseada em IA é realizada localmente, no próprio dispositivo, sem necessidade de serviços externos de IA ou transmissão do código-fonte da aplicação a provedores de IA de terceiros.
 
@@ -20,30 +20,30 @@ Por esse motivo, o acesso ao Syhunt Hybrid NX está atualmente restrito a empres
 
 A Syhunt continua comprometida em apoiar a comunidade de cibersegurança em geral, garantindo que seus recursos avançados de descoberta de vulnerabilidades por IA sejam disponibilizados de forma responsável. A eventual introdução de uma edição Community baseada em NX dependerá do resultado dessa avaliação em andamento.
 
-## Comparação dos modos de engine
+## Comparação dos modos de motor
 
-A tabela a seguir apresenta as engines de análise ativadas por cada modo durante os testes estáticos de segurança de aplicações (SAST).
+A tabela a seguir apresenta os motores de análise ativados por cada modo durante os testes estáticos de segurança de aplicações (SAST).
 
-| Engine de análise | Symbiotic AI | Deep AI Audit | Pure AI | Augmented | Deterministic |
+| Motor de análise | Symbiotic AI | Deep AI Audit | Pure AI | Augmented | Deterministic |
 |---|---|---|---|---|---|
-| Engine determinística (baseada em regras) | Sim | Sim | — | Sim | Sim |
-| Engine Symbiotic AI | Completo | Completo | Completo | Apenas pontuação de confiança | — |
-| Engine Deep AI Audit (Sastria) | — | Sim | Sim | — | — |
-| Engine Deep AI Audit (SastriaTwin) | — | Sim | Sim | — | — |
-| Engine Secrets AI | Completo | Completo | Completo | Apenas redução de falsos positivos | — |
-| Engine Jet AI (planejada) | Planejado | Planejado | Planejado | Planejado | — |
-| **Engines ativas** | **3** | **5** | **4** | **3** | **1** |
-| **Quantidade planejada de engines (incluindo JET-AI)** | **4** | **6** | **5** | **4** | **1** |
+| Motor determinístico (baseado em regras) | Sim | Sim | — | Sim | Sim |
+| Motor Symbiotic AI | Completo | Completo | Completo | Apenas pontuação de confiança | — |
+| Motor Deep AI Audit (Sastria) | — | Sim | Sim | — | — |
+| Motor Deep AI Audit (SastriaTwin) | — | Sim | Sim | — | — |
+| Motor Secrets AI | Completo | Completo | Completo | Apenas redução de falsos positivos | — |
+| Motor Jet AI (planejado) | Planejado | Planejado | Planejado | Planejado | — |
+| **Motores ativos** | **3** | **5** | **4** | **3** | **1** |
+| **Quantidade planejada de motores (incluindo JET-AI)** | **4** | **6** | **5** | **4** | **1** |
 | **GPU obrigatória** | **Não** | **Sim** | **Sim** | **Não** | **Não** |
 | **Identificador CLI** | `symb` | `deep` | `pure` | `aug` | `det` |
 
-FP Reduction significa redução de falsos positivos. O JET-AI está em desenvolvimento, com integração completa prevista para o início de 2027. O JET-AI ainda não foi integrado ao Syhunt; sua inclusão na tabela reflete a composição planejada das engines. Um travessão indica que a engine não é ativada no modo selecionado.
+FP Reduction significa redução de falsos positivos. O JET-AI está em desenvolvimento, com integração completa prevista para o início de 2027. O JET-AI ainda não foi integrado ao Syhunt; sua inclusão na tabela reflete a composição planejada dos motores. Um travessão indica que o motor não é ativado no modo selecionado.
 
 ## Compatibilidade dos scanners
 
-A disponibilidade dos modos de engine depende do tipo de análise de segurança realizada. A análise estática (SAST) e a análise mobile (MAST) oferecem suporte aos cinco modos, a análise dinâmica (DAST) oferece suporte a três e a análise de APIs (AAST) oferece suporte a dois.
+A disponibilidade dos modos de motor depende do tipo de análise de segurança realizada. A análise estática (SAST) e a análise mobile (MAST) oferecem suporte aos cinco modos, a análise dinâmica (DAST) oferece suporte a três e a análise de APIs (AAST) oferece suporte a dois.
 
-| Modo de engine | Análise estática (SAST) | Análise mobile (MAST) | Análise dinâmica (DAST) | Análise de APIs (AAST) | GPU obrigatória |
+| Modo de motor | Análise estática (SAST) | Análise mobile (MAST) | Análise dinâmica (DAST) | Análise de APIs (AAST) | GPU obrigatória |
 |---|---|---|---|---|---|
 | Symbiotic AI | Sim | Sim | Sim | Não | Não |
 | Deep AI Audit | Sim | Sim | Não | Não | Sim |
@@ -53,13 +53,13 @@ A disponibilidade dos modos de engine depende do tipo de análise de segurança 
 
 Deep AI Audit e Pure AI são atualmente exclusivos das análises estática e mobile. Todos os modos disponíveis para análise dinâmica e de APIs podem operar sem exigir uma GPU.
 
-## Engines de análise e cobertura
+## Motores de análise e cobertura
 
 O Syhunt Hybrid NX integra várias tecnologias de análise, cada uma com sua própria cobertura de vulnerabilidades, suporte a linguagens de programação, cobertura de frameworks e requisitos computacionais. Os números de cobertura abaixo referem-se à análise de código-fonte.
 
-### Engine determinística
+### Motor determinístico
 
-A engine de análise clássica da Syhunt, baseada em regras, desenvolvida e continuamente aprimorada ao longo de sucessivas gerações do produto.
+O motor de análise clássico da Syhunt, baseado em regras, desenvolvido e continuamente aprimorado ao longo de sucessivas gerações do produto.
 
 - 49 categorias de vulnerabilidades.
 - Suporte limitado à detecção de segredos.
@@ -67,11 +67,11 @@ A engine de análise clássica da Syhunt, baseada em regras, desenvolvida e cont
 - 29 frameworks.
 - Não requer GPU.
 
-A engine determinística fornece a base da análise de segurança tradicional e permanece disponível independentemente das novas engines baseadas em IA.
+O motor determinístico fornece a base da análise de segurança tradicional e permanece disponível independentemente dos novos motores baseados em IA.
 
-### Engine Symbiotic AI
+### Motor Symbiotic AI
 
-A engine Symbiotic AI da Syhunt integra análise determinística e inteligência artificial em um sistema de análise unificado.
+O motor Symbiotic AI da Syhunt integra análise determinística e inteligência artificial em um sistema de análise unificado.
 
 A versão inicial concentra-se em cinco categorias principais de vulnerabilidades:
 
@@ -81,25 +81,25 @@ A versão inicial concentra-se em cinco categorias principais de vulnerabilidade
 - Inclusão remota de arquivos (RFI) e inclusão local de arquivos (LFI).
 - Exposição de segredos.
 
-Inicialmente, a engine concentra-se em PHP, JavaScript, Python e Java, oferecendo também recursos de análise independentes de linguagem. Está previsto suporte especializado a 20 linguagens de programação, além da expansão da cobertura de vulnerabilidades.
+Inicialmente, o motor concentra-se em PHP, JavaScript, Python e Java, oferecendo também recursos de análise independentes de linguagem. Está previsto suporte especializado a 20 linguagens de programação, além da expansão da cobertura de vulnerabilidades.
 
-A engine cobre mais de 60 frameworks e pode operar em CPUs convencionais sem exigir GPU. A aceleração por GPU pode melhorar ainda mais seu desempenho.
+O motor cobre mais de 60 frameworks e pode operar em CPUs convencionais sem exigir GPU. A aceleração por GPU pode melhorar ainda mais seu desempenho.
 
 #### Análise independente de linguagem
 
-Além do suporte especializado a linguagens de programação, a engine Symbiotic AI oferece recursos de análise independentes de linguagem, permitindo identificar possíveis vulnerabilidades de segurança em código-fonte escrito em outras linguagens de programação.
+Além do suporte especializado a linguagens de programação, o motor Symbiotic AI oferece recursos de análise independentes de linguagem, permitindo identificar possíveis vulnerabilidades de segurança em código-fonte escrito em outras linguagens de programação.
 
 Por padrão, a análise independente de linguagem opera de forma mais restrita em todos os métodos de análise (hunt methods), para minimizar falsos positivos e manter a qualidade e a confiabilidade dos resultados.
 
-O método de análise **Complete Paranoid** é uma exceção, habilitando o modo experimental completo de análise independente de linguagem da engine Symbiotic AI. Isso permite uma análise de segurança mais abrangente do código-fonte, independentemente da linguagem de programação utilizada.
+O método de análise **Complete Paranoid** é uma exceção, habilitando o modo experimental completo de análise independente de linguagem do motor Symbiotic AI. Isso permite uma análise de segurança mais abrangente do código-fonte, independentemente da linguagem de programação utilizada.
 
-Quando combinado com um modo de engine que ativa todos os recursos da engine Symbiotic AI, o método Complete Paranoid pode, portanto, ser usado para analisar aplicações escritas em linguagens de programação ainda não oficialmente suportadas pela Syhunt.
+Quando combinado com um modo de motor que ativa todos os recursos do motor Symbiotic AI, o método Complete Paranoid pode, portanto, ser usado para analisar aplicações escritas em linguagens de programação ainda não oficialmente suportadas pela Syhunt.
 
 Como esse recurso é experimental, a precisão da detecção de vulnerabilidades pode variar e a análise pode gerar um número maior de falsos positivos, especialmente ao analisar código-fonte escrito em linguagens de programação não suportadas.
 
-### Engines Sastria AI
+### Motores Sastria AI
 
-As engines Sastria AI, incluindo Sastria e SastriaTwin, utilizam modelos avançados de raciocínio por IA, executados localmente e especializados em análise de segurança de aplicações. Essas engines fornecem os recursos de análise aprofundada disponíveis nos modos Deep AI Audit e Pure AI.
+Os motores Sastria AI, incluindo Sastria e SastriaTwin, utilizam modelos avançados de raciocínio por IA, executados localmente e especializados em análise de segurança de aplicações. Esses motores fornecem os recursos de análise aprofundada disponíveis nos modos Deep AI Audit e Pure AI.
 
 Sua cobertura inclui:
 
@@ -110,15 +110,15 @@ Sua cobertura inclui:
 - Especialização em 20 linguagens de programação, além de recursos de análise independentes de linguagem.
 - Mais de 50 frameworks.
 
-É necessário hardware de GPU compatível para ativar essas engines.
+É necessário hardware de GPU compatível para ativar esses motores.
 
 #### Arquitetura de análise paralela
 
-As engines Sastria AI operam em paralelo com o outro fluxo de análise, sem aguardar sua conclusão.
+Os motores Sastria AI operam em paralelo com o outro fluxo de análise, sem aguardar sua conclusão.
 
-No modo Deep AI Audit, as engines Sastria AI são executadas simultaneamente ao fluxo combinado de análise das engines determinística, Symbiotic AI e Secrets AI. A engine determinística e a engine Symbiotic AI não constituem fluxos paralelos separados. A engine Secrets AI opera em conjunto com a engine Symbiotic AI.
+No modo Deep AI Audit, os motores Sastria AI são executados simultaneamente ao fluxo combinado de análise dos motores determinístico, Symbiotic AI e Secrets AI. O motor determinístico e o motor Symbiotic AI não constituem fluxos paralelos separados. O motor Secrets AI opera em conjunto com o motor Symbiotic AI.
 
-No modo Pure AI, as engines Sastria AI são executadas simultaneamente ao fluxo combinado de análise das engines Symbiotic AI e Secrets AI, sem ativar a engine determinística independente.
+No modo Pure AI, os motores Sastria AI são executados simultaneamente ao fluxo combinado de análise dos motores Symbiotic AI e Secrets AI, sem ativar o motor determinístico independente.
 
 Essa arquitetura permite que o raciocínio independente por IA ocorra em conjunto com as demais tecnologias de análise, sem introduzir uma dependência sequencial entre os dois fluxos.
 
@@ -127,7 +127,7 @@ Essa arquitetura permite que o raciocínio independente por IA ocorra em conjunt
 ```mermaid
 flowchart TD
     A[Código-fonte] --> B[Fluxo Deterministic, Symbiotic AI e Secrets AI]
-    A --> C[Engines Sastria AI]
+    A --> C[Motores Sastria AI]
     B --> D[Resultados da análise de segurança]
     C --> D
 ```
@@ -137,7 +137,7 @@ flowchart TD
 ```mermaid
 flowchart TD
     A[Código-fonte] --> B[Fluxo Symbiotic AI e Secrets AI]
-    A --> C[Engines Sastria AI]
+    A --> C[Motores Sastria AI]
     B --> D[Resultados da análise de segurança]
     C --> D
 ```
@@ -146,19 +146,19 @@ Os diagramas mostram o Secrets AI como parte do fluxo Symbiotic AI e não especi
 
 #### Análise independente de linguagem
 
-Diferentemente da engine Symbiotic AI, as engines Sastria AI operam com todos os seus recursos de análise em todos os métodos de análise, incluindo os recursos de análise independentes de linguagem.
+Diferentemente do motor Symbiotic AI, os motores Sastria AI operam com todos os seus recursos de análise em todos os métodos de análise, incluindo os recursos de análise independentes de linguagem.
 
-Embora essas engines sejam especializadas em 20 linguagens de programação, sua análise não se limita a essas linguagens. Elas também podem analisar código-fonte escrito em linguagens de programação ainda não oficialmente suportadas pela Syhunt.
+Embora esses motores sejam especializados em 20 linguagens de programação, sua análise não se limita a essas linguagens. Elas também podem analisar código-fonte escrito em linguagens de programação ainda não oficialmente suportadas pela Syhunt.
 
-Não é necessário selecionar o método Complete Paranoid para habilitar a análise independente de linguagem completa ao utilizar as engines Sastria AI. Todos os seus recursos estão disponíveis sempre que o modo Deep AI Audit ou Pure AI for selecionado, independentemente do método de análise.
+Não é necessário selecionar o método Complete Paranoid para habilitar a análise independente de linguagem completa ao utilizar os motores Sastria AI. Todos os seus recursos estão disponíveis sempre que o modo Deep AI Audit ou Pure AI for selecionado, independentemente do método de análise.
 
-### Engine Jet AI (JET-AI)
+### Motor Jet AI (JET-AI)
 
 O JET-AI é um modelo de IA leve, projetado para aprimorar a análise de segurança da Syhunt por meio de tomadas de decisão rápidas assistidas por IA.
 
 O JET-AI ainda está em desenvolvimento ativo e não foi integrado ao Syhunt. A integração completa está prevista para o início de 2027. O modelo já está incluído na distribuição de modelos em ISO, portanto os usuários que instalaram o pacote correspondente não precisarão baixar o modelo JET-AI separadamente quando a integração estiver disponível.
 
-### Comparação da cobertura das engines de análise
+### Comparação da cobertura dos motores de análise
 
 | Recurso | Deterministic | Symbiotic AI | Sastria AI |
 |---|---|---|---|
@@ -172,34 +172,34 @@ O JET-AI ainda está em desenvolvimento ativo e não foi integrado ao Syhunt. A 
 | Aceleração por GPU | — | Suportado | Obrigatória |
 | Serviços externos de IA necessários | Não | Não | Não |
 
-A cobertura das engines individuais é complementar e pode se sobrepor. As quantidades de categorias de vulnerabilidades, linguagens de programação e frameworks não devem ser somadas para calcular a cobertura total de um modo de engine.
+A cobertura dos motores individuais é complementar e pode se sobrepor. As quantidades de categorias de vulnerabilidades, linguagens de programação e frameworks não devem ser somadas para calcular a cobertura total de um modo de motor.
 
 ### Comparação da análise independente de linguagem
 
-| Recurso | Engine Symbiotic AI | Engines Sastria AI |
+| Recurso | Motor Symbiotic AI | Motores Sastria AI |
 |---|---|---|
 | Métodos de análise diferentes de Complete Paranoid | Restrito para minimizar falsos positivos | Completo |
 | Método de análise Complete Paranoid | Modo completo experimental | Completo |
 | Análise de linguagens de programação não suportadas | Modo completo recomendado | Suportado em todos os métodos de análise |
 | GPU obrigatória | Não | Sim |
 
-Os modos de engine determinam quais engines de análise são ativadas, enquanto os métodos de análise determinam o escopo e a agressividade da avaliação de segurança. O comportamento da Symbiotic AI descrito acima aplica-se aos modos que ativam todos os seus recursos de análise, e não apenas a pontuação de confiança.
+Os modos de motor determinam quais motores de análise são ativados, enquanto os métodos de análise determinam o escopo e a agressividade da avaliação de segurança. O comportamento da Symbiotic AI descrito acima aplica-se aos modos que ativam todos os seus recursos de análise, e não apenas a pontuação de confiança.
 
-## Modos de engine disponíveis
+## Modos de motor disponíveis
 
 ### Symbiotic AI
 
 Combina a análise determinística tradicional com a tecnologia Symbiotic AI da Syhunt, na qual a análise determinística e a inteligência artificial operam em conjunto como um sistema integrado.
 
-Esse modo foi projetado para equilibrar profundidade de análise, desempenho e requisitos de hardware. Durante a análise estática, ativa todos os recursos das engines Symbiotic AI e Secrets AI, em conjunto com a engine determinística.
+Esse modo foi projetado para equilibrar profundidade de análise, desempenho e requisitos de hardware. Durante a análise estática, ativa todos os recursos dos motores Symbiotic AI e Secrets AI, em conjunto com o motor determinístico.
 
-**Engines ativas em SAST (3):**
+**Motores ativos em SAST (3):**
 
-- Engine determinística (baseada em regras)
-- Engine Symbiotic AI (Completo)
-- Engine Secrets AI (Completo)
+- Motor determinístico (baseado em regras)
+- Motor Symbiotic AI (Completo)
+- Motor Secrets AI (Completo)
 
-**Adição planejada:** Engine Jet AI (ainda não integrada).
+**Adição planejada:** Motor Jet AI (ainda não integrado).
 
 **Disponibilidade:** SAST, DAST e MAST.  
 **GPU obrigatória:** Não.  
@@ -207,19 +207,19 @@ Esse modo foi projetado para equilibrar profundidade de análise, desempenho e r
 
 ### Deep AI Audit
 
-O modo de engine mais abrangente do Syhunt Hybrid NX. Combina as cinco engines de análise atualmente disponíveis, incluindo a análise determinística tradicional, Symbiotic AI e os modelos avançados de raciocínio por IA Sastria e SastriaTwin, para realizar análises de segurança mais aprofundadas.
+O modo de motor mais abrangente do Syhunt Hybrid NX. Combina os cinco motores de análise atualmente disponíveis, incluindo a análise determinística tradicional, Symbiotic AI e os modelos avançados de raciocínio por IA Sastria e SastriaTwin, para realizar análises de segurança mais aprofundadas.
 
-As engines Sastria AI operam em paralelo com o fluxo combinado de análise das engines determinística, Symbiotic AI e Secrets AI. Esse modo foi projetado para avaliações de segurança abrangentes que se beneficiam de tecnologias complementares de análise determinística e baseada em IA.
+Os motores Sastria AI operam em paralelo com o fluxo combinado de análise dos motores determinístico, Symbiotic AI e Secrets AI. Esse modo foi projetado para avaliações de segurança abrangentes que se beneficiam de tecnologias complementares de análise determinística e baseada em IA.
 
-**Engines ativas (5):**
+**Motores ativos (5):**
 
-- Engine determinística (baseada em regras)
-- Engine Symbiotic AI (Completo)
-- Engine Deep AI Audit (Sastria)
-- Engine Deep AI Audit (SastriaTwin)
-- Engine Secrets AI (Completo)
+- Motor determinístico (baseado em regras)
+- Motor Symbiotic AI (Completo)
+- Motor Deep AI Audit (Sastria)
+- Motor Deep AI Audit (SastriaTwin)
+- Motor Secrets AI (Completo)
 
-**Adição planejada:** Engine Jet AI (ainda não integrada).
+**Adição planejada:** Motor Jet AI (ainda não integrado).
 
 **Disponibilidade:** SAST e MAST.  
 **GPU obrigatória:** Sim.  
@@ -227,20 +227,20 @@ As engines Sastria AI operam em paralelo com o fluxo combinado de análise das e
 
 ### Pure AI
 
-Realiza análise de segurança nativa de IA sem ativar a engine determinística clássica independente da Syhunt.
+Realiza análise de segurança nativa de IA sem ativar o motor determinístico clássico independente da Syhunt.
 
-Esse modo ativa as quatro engines de análise baseadas em IA atualmente disponíveis, incluindo todos os recursos das engines Symbiotic AI e Secrets AI, além dos recursos avançados de raciocínio por IA de Sastria e SastriaTwin. As engines Sastria AI operam em paralelo com o fluxo combinado de análise Symbiotic AI e Secrets AI.
+Esse modo ativa os quatro motores de análise baseados em IA atualmente disponíveis, incluindo todos os recursos dos motores Symbiotic AI e Secrets AI, além dos recursos avançados de raciocínio por IA de Sastria e SastriaTwin. Os motores Sastria AI operam em paralelo com o fluxo combinado de análise Symbiotic AI e Secrets AI.
 
-Embora a engine determinística independente não seja ativada, a engine Symbiotic AI mantém seus recursos de análise determinística e por IA inerentemente integrados.
+Embora o motor determinístico independente não seja ativado, o motor Symbiotic AI mantém seus recursos de análise determinística e por IA inerentemente integrados.
 
-**Engines ativas (4):**
+**Motores ativos (4):**
 
-- Engine Symbiotic AI (Completo)
-- Engine Deep AI Audit (Sastria)
-- Engine Deep AI Audit (SastriaTwin)
-- Engine Secrets AI (Completo)
+- Motor Symbiotic AI (Completo)
+- Motor Deep AI Audit (Sastria)
+- Motor Deep AI Audit (SastriaTwin)
+- Motor Secrets AI (Completo)
 
-**Adição planejada:** Engine Jet AI (ainda não integrada).
+**Adição planejada:** Motor Jet AI (ainda não integrado).
 
 **Disponibilidade:** SAST e MAST.  
 **GPU obrigatória:** Sim.  
@@ -250,17 +250,17 @@ Embora a engine determinística independente não seja ativada, a engine Symbiot
 
 Aprimora a análise determinística tradicional com avaliação de vulnerabilidades assistida por IA, pontuação de confiança e redução de falsos positivos. Também está prevista a incorporação da tecnologia JET-AI da Syhunt, atualmente em desenvolvimento, destinada a oferecer recursos mais amplos de tomada de decisão assistida por IA, além da redução de falsos positivos.
 
-Diferentemente do modo Symbiotic AI, durante a análise estática, o modo Augmented utiliza a engine Symbiotic AI exclusivamente para pontuação de confiança e a engine Secrets AI exclusivamente para redução de falsos positivos, em vez de ativar todos os seus recursos de análise.
+Diferentemente do modo Symbiotic AI, durante a análise estática, o modo Augmented utiliza o motor Symbiotic AI exclusivamente para pontuação de confiança e o motor Secrets AI exclusivamente para redução de falsos positivos, em vez de ativar todos os seus recursos de análise.
 
 Esse modo foi projetado para usuários que desejam manter a detecção de vulnerabilidades tradicional baseada em regras, beneficiando-se da análise assistida por IA e da melhoria da qualidade dos resultados, sem exigir hardware de GPU.
 
-**Engines ativas em SAST (3):**
+**Motores ativos em SAST (3):**
 
-- Engine determinística (baseada em regras)
-- Engine Symbiotic AI (Apenas pontuação de confiança)
-- Engine Secrets AI (Apenas redução de falsos positivos)
+- Motor determinístico (baseado em regras)
+- Motor Symbiotic AI (Apenas pontuação de confiança)
+- Motor Secrets AI (Apenas redução de falsos positivos)
 
-**Adição planejada:** Engine Jet AI (ainda não integrada).
+**Adição planejada:** Motor Jet AI (ainda não integrado).
 
 **Disponibilidade:** SAST, DAST, MAST e AAST.  
 **GPU obrigatória:** Não.  
@@ -268,13 +268,13 @@ Esse modo foi projetado para usuários que desejam manter a detecção de vulner
 
 ### Deterministic
 
-Utiliza exclusivamente a engine de análise determinística clássica da Syhunt, sem ativar nenhuma engine baseada em IA.
+Utiliza exclusivamente o motor de análise determinística clássico da Syhunt, sem ativar nenhum motor baseado em IA.
 
 Esse modo oferece a detecção tradicional de vulnerabilidades baseada em regras e mantém a abordagem clássica de análise sem IA disponível nas versões anteriores do Syhunt.
 
-**Engine ativa (1):**
+**Motor ativo (1):**
 
-- Engine determinística (baseada em regras)
+- Motor determinístico (baseado em regras)
 
 **Disponibilidade:** SAST, DAST, MAST e AAST.  
 **GPU obrigatória:** Não.  
@@ -284,17 +284,17 @@ Esse modo oferece a detecção tradicional de vulnerabilidades baseada em regras
 
 ### Pontuação de confiança da IA (AI Confidence Score)
 
-A engine Symbiotic AI introduz uma pontuação de confiança da IA para vulnerabilidades reportadas, expressa em uma porcentagem de 0% a 100%. Essa pontuação indica o nível de confiança da engine de IA em uma vulnerabilidade reportada e ajuda os usuários a priorizar os resultados para revisão e validação.
+O motor Symbiotic AI introduz uma pontuação de confiança da IA para vulnerabilidades reportadas, expressa em uma porcentagem de 0% a 100%. Essa pontuação indica o nível de confiança do motor de IA em uma vulnerabilidade reportada e ajuda os usuários a priorizar os resultados para revisão e validação.
 
 A pontuação de confiança é distinta da severidade da vulnerabilidade e não deve ser interpretada como garantia de que um resultado seja um verdadeiro positivo.
 
-A pontuação de confiança também está disponível no modo Augmented, no qual a engine Symbiotic AI opera no modo de pontuação de confiança apenas durante a análise estática.
+A pontuação de confiança também está disponível no modo Augmented, no qual o motor Symbiotic AI opera no modo de pontuação de confiança apenas durante a análise estática.
 
 ### SurgicalPatch
 
 SurgicalPatch é um recurso de remediação baseado em IA que gera exemplos de patches direcionados no código-fonte para vulnerabilidades reportadas. Na interface Web, a aba SurgicalPatch nos detalhes da vulnerabilidade exibe as alterações propostas no formato diff, permitindo aos usuários revisar adições e remoções e salvar o patch proposto.
 
-O SurgicalPatch está disponível somente quando a análise Sastria AI está incluída na configuração de análise selecionada, por meio do modo de engine **Deep AI Audit** ou **Pure AI**.
+O SurgicalPatch está disponível somente quando a análise Sastria AI está incluída na configuração de análise selecionada, por meio do modo de motor **Deep AI Audit** ou **Pure AI**.
 
 Os patches gerados por IA são fornecidos como exemplos de remediação. Os usuários devem revisar, validar e testar cuidadosamente as alterações propostas antes de adotá-las, para garantir que sejam seguras, apropriadas e compatíveis com a aplicação.
 
@@ -324,7 +324,7 @@ Para informações detalhadas sobre compatibilidade de hardware, requisitos adic
 
 ## Instalação dos modelos de IA
 
-As engines de análise baseadas em IA introduzidas no Syhunt Hybrid NX exigem modelos de IA instalados localmente. Esses modelos são distribuídos separadamente pela Syhunt na forma de imagens ISO.
+Os motores de análise baseados em IA introduzidos no Syhunt Hybrid NX exigem modelos de IA instalados localmente. Esses modelos são distribuídos separadamente pela Syhunt na forma de imagens ISO.
 
 ### Pacotes de instalação dos modelos
 
@@ -379,29 +379,29 @@ Ambas as imagens ISO contêm suas próprias cópias dos seguintes programas de i
 | `setup.jar` | Linux e macOS |
 | `setup.sh` | Linux e macOS |
 
-Os modelos de IA são instalados localmente e utilizados diretamente pelas engines de análise baseadas em IA da Syhunt. Nenhum serviço externo de inferência de IA é necessário.
+Os modelos de IA são instalados localmente e utilizados diretamente pelos motores de análise baseados em IA da Syhunt. Nenhum serviço externo de inferência de IA é necessário.
 
-## Seleção de um modo de engine
+## Seleção de um modo de motor
 
 ### Web UI
 
 Ao configurar uma análise na interface Web do Syhunt Hybrid, selecione o modo desejado na seção Engine Mode da interface de configuração da análise.
 
-Os modos de engine disponíveis dependem do tipo de análise que está sendo configurada.
+Os modos de motor disponíveis dependem do tipo de análise que está sendo configurada.
 
-Symbiotic AI é o modo de engine padrão tanto para análise estática quanto para análise dinâmica na interface Web do Syhunt Hybrid NX.
+Symbiotic AI é o modo de motor padrão tanto para análise estática quanto para análise dinâmica na interface Web do Syhunt Hybrid NX.
 
 ### Interface de linha de comando (CLI)
 
-Ao realizar análises por meio da interface de linha de comando, o modo de engine desejado pode ser especificado usando o parâmetro `-em` do comando `scancode` ou `scanurl`.
+Ao realizar análises por meio da interface de linha de comando, o modo de motor desejado pode ser especificado usando o parâmetro `-em` do comando `scancode` ou `scanurl`.
 
 **Sintaxe do parâmetro:** `-em:[engine mode]`
 
 #### Análise estática (scancode)
 
-O comando `scancode` oferece suporte aos cinco modos de engine.
+O comando `scancode` oferece suporte aos cinco modos de motor.
 
-| Parâmetro | Modo de engine |
+| Parâmetro | Modo de motor |
 |---|---|
 | `-em:symb` | Symbiotic AI |
 | `-em:deep` | Deep AI Audit |
@@ -413,9 +413,9 @@ Se o parâmetro `-em` for omitido, o modo Deterministic será utilizado por padr
 
 #### Análise dinâmica (scanurl)
 
-O comando `scanurl` oferece suporte aos três modos de engine a seguir.
+O comando `scanurl` oferece suporte aos três modos de motor a seguir.
 
-| Parâmetro | Modo de engine |
+| Parâmetro | Modo de motor |
 |---|---|
 | `-em:symb` | Symbiotic AI (Padrão) |
 | `-em:aug` | Augmented |
@@ -425,9 +425,9 @@ Se o parâmetro `-em` for omitido, o modo Symbiotic AI será utilizado por padr�
 
 Os modos Deep AI Audit (`deep`) e Pure AI (`pure`) não estão disponíveis ao utilizar o scanner dinâmico.
 
-## Modos de engine padrão
+## Modos de motor padrão
 
-Durante a fase inicial de lançamento do Syhunt Hybrid NX, o modo de engine padrão depende do scanner e da interface utilizada para iniciar uma análise.
+Durante a fase inicial de lançamento do Syhunt Hybrid NX, o modo de motor padrão depende do scanner e da interface utilizada para iniciar uma análise.
 
 | Scanner | Interface Web (NX) | CLI (NX) |
 |---|---|---|
@@ -438,9 +438,9 @@ O modo Deterministic foi mantido intencionalmente como padrão do comando `scanc
 
 A transição do modo padrão do `scancode` para Symbiotic AI está prevista para ocorrer após a primeira rodada de correções de bugs e atualizações de estabilização.
 
-Para análise dinâmica, Symbiotic AI já é o modo de engine padrão tanto na interface Web quanto na interface de linha de comando.
+Para análise dinâmica, Symbiotic AI já é o modo de motor padrão tanto na interface Web quanto na interface de linha de comando.
 
-Para garantir um comportamento de análise consistente entre versões futuras, recomenda-se que os usuários especifiquem explicitamente seu modo de engine preferido ao configurar análises automatizadas ou integrações de CI/CD.
+Para garantir um comportamento de análise consistente entre versões futuras, recomenda-se que os usuários especifiquem explicitamente seu modo de motor preferido ao configurar análises automatizadas ou integrações de CI/CD.
 
 ## Licenciamento e disponibilidade
 
