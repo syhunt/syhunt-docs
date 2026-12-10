@@ -57,8 +57,9 @@ Como las API son cajas negras, Syhunt necesita una especificación para escanear
    > [!NOTE]
    > Obtendrá un error **Invalid target** si introduce la URL de la propia API en lugar de la URL de su especificación, o si la especificación no es válida.
 5. Seleccione un método de escaneo. Recomendamos **Application Scan (Default)**, que busca todas las vulnerabilidades con la configuración recomendada. Consulte [Métodos de Escaneo](hunt-methods.md).
-6. *(Opcional)* Haga clic en **Preferences** junto a la URL de destino para personalizar la configuración de la API.
-7. Haga clic en **Start Scan**.
+6. Seleccione un modo de motor o mantenga seleccionado el modo predeterminado. Consulte [Modos del Motor](engine-modes.md).
+7. *(Opcional)* Haga clic en **Preferences** junto a la URL de destino para personalizar la configuración de la API.
+8. Haga clic en **Start Scan**.
 
 Puede hacer clic en **View Report** en cualquier momento durante el escaneo para ver los resultados obtenidos hasta ese momento en un informe HTML.
 

@@ -66,7 +66,8 @@ Siga estos pasos para ejecutar un escaneo de código fuente y generar un informe
 3. Introduzca la URL del proyecto o el archivo que desea escanear.
 4. *(Opcional)* Si introdujo una URL de proyecto, también puede introducir el nombre de una rama. Si lo deja en blanco, se utiliza la rama principal.
 5. Seleccione un método de escaneo. Recomendamos **Application Code Scan (Default)**, que busca todas las vulnerabilidades con la configuración recomendada. Los métodos se explican en [Métodos de Escaneo](hunt-methods.md).
-6. Haga clic en **Start Scan**.
+7. Seleccione un modo de motor o mantenga seleccionado el modo predeterminado. Consulte [Modos del Motor](engine-modes.md).
+8. Haga clic en **Start Scan**.
 
 Al finalizar el escaneo, haga clic en **View Report** para abrir los resultados como informe HTML, o en **Export** para descargarlos en el formato que prefiera.
 

@@ -35,6 +35,7 @@ New to Syhunt? Start with the [Welcome Guide](getting-started/welcome-guide.md),
 | [Source Code Scanning (SAST/MAST)](scanning/code-scanning.md) | White-box scans of web and mobile source code. |
 | [Web API Scanning](scanning/api-scanning.md) | Scanning APIs from their specifications. |
 | [Hunt Methods](scanning/hunt-methods.md) | Choosing a scan method. |
+| [Engine Modes](scanning/engine-modes.md) | Choosing an engine mode. |
 | [Ignore Rules](scanning/ignore-rules.md) | Suppressing findings. |
 | [Scheduling Scans](scanning/scheduling.md) | Running scans automatically. |
 | [Forensic Log Analysis](scanning/forensic-log-analysis.md) | Investigating attacks from web server logs. |

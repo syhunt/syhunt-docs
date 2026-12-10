@@ -66,7 +66,8 @@ Follow these steps to run a source code scan and generate a vulnerability report
 3. Enter the project URL, or the file to scan.
 4. *(Optional)* If you entered a project URL, you can also enter a branch name. If you leave it blank, the main branch is used.
 5. Select a scan method. We recommend **Application Code Scan (Default)**, which checks for all vulnerabilities using the recommended settings. The methods are explained in [Hunt Methods](hunt-methods.md).
-6. Click **Start Scan**.
+6. Select an engine mode or leave the default one selected. See [Engine Modes](engine-modes.md).
+7. Click **Start Scan**.
 
 When the scan finishes, click **View Report** to open the results as an HTML report, or **Export** to download them in your preferred format.
 

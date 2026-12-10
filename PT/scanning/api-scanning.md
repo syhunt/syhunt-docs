@@ -57,8 +57,9 @@ Como as APIs são caixas-pretas, o Syhunt precisa de uma especificação para fa
    > [!NOTE]
    > Você receberá um erro **Invalid target** se informar a URL da própria API em vez da URL da especificação, ou se a especificação for inválida.
 5. Selecione um método de varredura. Recomendamos o **Application Scan (Default)**, que procura todas as vulnerabilidades usando as configurações recomendadas. Consulte [Métodos de Varredura](hunt-methods.md).
-6. *(Opcional)* Clique em **Preferences**, ao lado da URL alvo, para personalizar as configurações da API.
-7. Clique em **Start Scan**.
+6. Selecione um modo de motor ou mantenha o modo padrão selecionado. Consulte [Modos de Motor](engine-modes.md).
+7. *(Opcional)* Clique em **Preferences**, ao lado da URL alvo, para personalizar as configurações da API.
+8. Clique em **Start Scan**.
 
 Você pode clicar em **View Report** a qualquer momento durante a varredura para ver os resultados obtidos até então em um relatório HTML.
 

@@ -66,7 +66,8 @@ Siga estes passos para fazer uma varredura de código-fonte e gerar um relatóri
 3. Informe a URL do projeto ou o arquivo a ser verificado.
 4. *(Opcional)* Se informou a URL de um projeto, também pode informar o nome de um branch. Se deixar em branco, será usado o branch principal.
 5. Selecione um método de varredura. Recomendamos o **Application Code Scan (Default)**, que procura todas as vulnerabilidades usando as configurações recomendadas. Os métodos são explicados em [Métodos de Varredura](hunt-methods.md).
-6. Clique em **Start Scan**.
+6. Selecione um modo de motor ou mantenha o modo padrão selecionado. Consulte [Modos de Motor](engine-modes.md).
+7. Clique em **Start Scan**.
 
 Ao final da varredura, clique em **View Report** para abrir os resultados como relatório HTML, ou em **Export** para baixá-los no formato de sua preferência.
 

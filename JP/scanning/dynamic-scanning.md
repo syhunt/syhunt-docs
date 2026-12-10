@@ -37,7 +37,8 @@ ASP (Classic) · ASP.NET · Java / JSP · JavaScript · Lua · Perl · PHP · Py
 4. スキャンする Web サイトの URL を入力します。<br>![](../../images/dynamic_targetdef.png)
 5. スキャン方式を選択します。推奨設定ですべての脆弱性をチェックする **Application Scan (Default)** をお勧めします。各方式については[スキャン方式](hunt-methods.md)で説明しています。
 6. *（任意）* **Preferences** をクリックします。**Technologies** タブで、対象の Web サイトで使用されている技術を選択します。同じ画面で、サイト固有のその他の設定も変更できます。設定を確認し、**Save** をクリックします。
-7. **Start Scan** をクリックします。
+7. エンジンモードを選択するか、デフォルトのモードをそのまま使用します。[エンジンモード](engine-modes.md)を参照してください。
+8. **Start Scan** をクリックします。
 
 スキャンが完了したら、**View Report** をクリックして結果を HTML レポートとして開くか、**Export** をクリックして任意の形式でダウンロードします。
 

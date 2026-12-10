@@ -36,8 +36,9 @@ Follow these steps to run a dynamic scan and generate a vulnerability report:
 3. In the Syhunt Web UI, click Dynamic's **New Scan** button.<br>![](../../images/dynamic_icon.png)
 4. Enter the URL of the website you want to scan.<br>![](../../images/dynamic_targetdef.png)
 5. Select a scan method. We recommend **Application Scan (Default)**, which checks for all vulnerabilities using the recommended settings. The methods are explained in [Hunt Methods](hunt-methods.md).
-6. *(Optional)* Click **Preferences**. On the **Technologies** tab, select the technologies used by the target website. You can change other site-specific preferences on the same screen. Review the settings and click **Save**.
-7. Click **Start Scan**.
+6. Select an engine mode or leave the default one selected. See [Engine Modes](engine-modes.md).
+7. *(Optional)* Click **Preferences**. On the **Technologies** tab, select the technologies used by the target website. You can change other site-specific preferences on the same screen. Review the settings and click **Save**.
+8. Click **Start Scan**.
 
 When the scan finishes, click **View Report** to open the results as an HTML report, or **Export** to download them in your preferred format.
 

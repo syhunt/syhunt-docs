@@ -35,6 +35,7 @@ Documentação do **Syhunt Hybrid** e de seus módulos: Syhunt Dynamic (DAST), S
 | [Varredura de Código-Fonte (SAST/MAST)](scanning/code-scanning.md) | Varreduras caixa-branca de código-fonte web e mobile. |
 | [Varredura de APIs Web](scanning/api-scanning.md) | Varredura de APIs a partir de suas especificações. |
 | [Métodos de Varredura](scanning/hunt-methods.md) | Como escolher um método de varredura. |
+| [Modos de Motor](scanning/engine-modes.md) | Como escolher um modo de motor. |
 | [Regras de Exclusão](scanning/ignore-rules.md) | Como suprimir resultados. |
 | [Agendamento de Varreduras](scanning/scheduling.md) | Como executar varreduras automaticamente. |
 | [Análise Forense de Logs](scanning/forensic-log-analysis.md) | Investigação de ataques a partir de logs de servidores web. |

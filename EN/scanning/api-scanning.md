@@ -57,8 +57,9 @@ Because APIs are black boxes, Syhunt needs a specification to scan one: it provi
    > [!NOTE]
    > You'll get an **Invalid target** error if you enter the API's own URL instead of its specification URL, or if the specification is invalid.
 5. Select a scan method. We recommend **Application Scan (Default)**, which checks for all vulnerabilities using the recommended settings. See [Hunt Methods](hunt-methods.md).
-6. *(Optional)* Click **Preferences** next to the target URL to customize the API's settings.
-7. Click **Start Scan**.
+6. Select an engine mode or leave the default one selected. See [Engine Modes](engine-modes.md).
+7. *(Optional)* Click **Preferences** next to the target URL to customize the API's settings.
+8. Click **Start Scan**.
 
 You can click **View Report** at any time during the scan to see the results so far as an HTML report.
 

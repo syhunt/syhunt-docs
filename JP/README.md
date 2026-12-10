@@ -35,6 +35,7 @@ Syhunt を初めてお使いの方は、まず[ウェルカムガイド](getting
 | [ソースコードスキャン (SAST/MAST)](scanning/code-scanning.md) | Web およびモバイルのソースコードのホワイトボックススキャン。 |
 | [Web API スキャン](scanning/api-scanning.md) | 仕様書に基づく API のスキャン。 |
 | [スキャン方式 (Hunt Methods)](scanning/hunt-methods.md) | スキャン方式の選び方。 |
+| [エンジンモード](scanning/engine-modes.md) | エンジンモードの選択。 |
 | [除外ルール](scanning/ignore-rules.md) | 検出結果の抑制。 |
 | [スキャンのスケジュール設定](scanning/scheduling.md) | スキャンの自動実行。 |
 | [フォレンジックログ分析](scanning/forensic-log-analysis.md) | Web サーバーのログからの攻撃の調査。 |

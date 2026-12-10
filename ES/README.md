@@ -35,6 +35,7 @@ Documentación de **Syhunt Hybrid** y sus módulos: Syhunt Dynamic (DAST), Syhun
 | [Escaneo de Código Fuente (SAST/MAST)](scanning/code-scanning.md) | Escaneos de caja blanca del código fuente web y móvil. |
 | [Escaneo de API Web](scanning/api-scanning.md) | Escaneo de API a partir de sus especificaciones. |
 | [Métodos de Escaneo](scanning/hunt-methods.md) | Cómo elegir un método de escaneo. |
+| [Modos del motor](scanning/engine-modes.md) | Selección del modo del motor. |
 | [Reglas de Exclusión](scanning/ignore-rules.md) | Cómo suprimir hallazgos. |
 | [Programación de Escaneos](scanning/scheduling.md) | Ejecución automática de escaneos. |
 | [Análisis Forense de Registros](scanning/forensic-log-analysis.md) | Investigación de ataques a partir de los registros del servidor web. |

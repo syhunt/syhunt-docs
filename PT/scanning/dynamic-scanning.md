@@ -36,8 +36,9 @@ Siga estes passos para fazer uma varredura dinâmica e gerar um relatório de vu
 3. Na interface web do Syhunt, clique no botão **New Scan** do Dynamic.<br>![](../../images/dynamic_icon.png)
 4. Informe a URL do site cuja varredura deseja fazer.<br>![](../../images/dynamic_targetdef.png)
 5. Selecione um método de varredura. Recomendamos o **Application Scan (Default)**, que procura todas as vulnerabilidades usando as configurações recomendadas. Os métodos são explicados em [Métodos de Varredura](hunt-methods.md).
-6. *(Opcional)* Clique em **Preferences**. Na aba **Technologies**, selecione as tecnologias usadas pelo site alvo. Na mesma tela, você pode alterar outras preferências específicas do site. Revise as configurações e clique em **Save**.
-7. Clique em **Start Scan**.
+6. Selecione um modo de motor ou mantenha o modo padrão selecionado. Consulte [Modos de Motor](engine-modes.md).
+7. *(Opcional)* Clique em **Preferences**. Na aba **Technologies**, selecione as tecnologias usadas pelo site alvo. Na mesma tela, você pode alterar outras preferências específicas do site. Revise as configurações e clique em **Save**.
+8. Clique em **Start Scan**.
 
 Ao final da varredura, clique em **View Report** para abrir os resultados como relatório HTML, ou em **Export** para baixá-los no formato de sua preferência.
 

@@ -37,7 +37,8 @@ Siga estos pasos para ejecutar un escaneo dinámico y generar un informe de vuln
 4. Introduzca la URL del sitio web que desea escanear.<br>![](../../images/dynamic_targetdef.png)
 5. Seleccione un método de escaneo. Recomendamos **Application Scan (Default)**, que busca todas las vulnerabilidades con la configuración recomendada. Los métodos se explican en [Métodos de Escaneo](hunt-methods.md).
 6. *(Opcional)* Haga clic en **Preferences**. En la pestaña **Technologies**, seleccione las tecnologías que utiliza el sitio web de destino. En la misma pantalla puede cambiar otras preferencias específicas del sitio. Revise la configuración y haga clic en **Save**.
-7. Haga clic en **Start Scan**.
+7. Seleccione un modo de motor o mantenga seleccionado el modo predeterminado. Consulte [Modos del Motor](engine-modes.md).
+8. Haga clic en **Start Scan**.
 
 Al finalizar el escaneo, haga clic en **View Report** para abrir los resultados como informe HTML, o en **Export** para descargarlos en el formato que prefiera.
 

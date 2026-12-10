@@ -47,7 +47,7 @@ import unicodedata
 # Settings
 # --------------------------------------------------------------------------
 
-VERSION = "7.2"
+VERSION = "7.3"
 PRODUCT = "Syhunt Hybrid"
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
