@@ -33,7 +33,7 @@ La siguiente tabla muestra los motores de análisis activados por cada modo dura
 | Motor Secrets AI | Completo | Completo | Completo | Solo reducción de falsos positivos | — |
 | Motor Jet AI (previsto) | Previsto | Previsto | Previsto | Previsto | — |
 | **Motores activos** | **3** | **5** | **4** | **3** | **1** |
-| **Número previsto de motores (incluido JET-AI)** | **4** | **6** | **5** | **4** | **1** |
+| **Número de motores (incluido JET-AI)** | **4** | **6** | **5** | **4** | **1** |
 | **GPU requerida** | **No** | **Sí** | **Sí** | **No** | **No** |
 | **Identificador CLI** | `symb` | `deep` | `pure` | `aug` | `det` |
 

@@ -33,7 +33,7 @@ The following table illustrates which analysis engines are activated by each eng
 | Secrets AI Engine | Full | Full | Full | FP Reduction Only | — |
 | Jet AI Engine (planned) | Planned | Planned | Planned | Planned | — |
 | **Active Engines** | **3** | **5** | **4** | **3** | **1** |
-| **Planned Engine Count (including JET-AI)** | **4** | **6** | **5** | **4** | **1** |
+| **Engine Count (including JET-AI)** | **4** | **6** | **5** | **4** | **1** |
 | **GPU Required** | **No** | **Yes** | **Yes** | **No** | **No** |
 | **CLI Identifier** | `symb` | `deep` | `pure` | `aug` | `det` |
 
