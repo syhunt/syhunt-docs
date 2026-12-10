@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """
-Build a single PDF from the Syhunt documentation in the ES/ subfolder.
+Build a single PDF per language from the Syhunt documentation.
 
-The pages are taken in the order they are linked from README.md, grouped
-under README's "##" sections. Internal links between pages become links
-inside the PDF, images are embedded from the shared images/ folder at the repo root, and the PDF gets a cover,
-a table of contents with page numbers, bookmarks and running headers.
+Each language lives in its own subfolder (EN/, PT/, ES/, JP/). The pages are
+taken in the order they are linked from that folder's README.md, grouped under
+README's "##" sections. Internal links between pages become links inside the
+PDF, images are embedded from the shared images/ folder at the repo root, and
+the PDF gets a cover, a table of contents with page numbers, bookmarks and
+running headers.
 
-The PDF is written one level above the repository root (../), so it never
-ends up inside the repository itself.
+The PDFs are written one level above the repository root (../), so they never
+end up inside the repository itself, and are named
+Syhunt-Hybrid-Documentation-<LANG>.pdf (e.g. Syhunt-Hybrid-Documentation-EN.pdf).
 
 Requirements (Python 3.8+):
     pip install markdown-it-py pygments weasyprint
@@ -18,14 +21,18 @@ WeasyPrint also needs the Pango libraries:
     - macOS:         brew install pango
     - Windows:       see https://doc.courtbouillon.org/weasyprint/stable/first_steps.html
 
+For Japanese, a CJK font such as Noto Sans CJK JP should be installed.
+
 If WeasyPrint is not available, the script falls back to Playwright/Chromium
 (pip install playwright && playwright install chromium); in that case the
 table of contents has no page numbers.
 
 Usage:
-    python3 build_pdf_ES.py                 # uses VERSION below
-    python3 build_pdf_ES.py --version 7.3   # override the version
-    python3 build_pdf_ES.py --html          # also keep the intermediate HTML
+    python3 build_pdf.py                    # build every language folder found
+    python3 build_pdf.py EN                 # build only EN
+    python3 build_pdf.py PT ES              # build several
+    python3 build_pdf.py --version 7.3      # override the version shown in the PDF
+    python3 build_pdf.py --html             # also keep the intermediate HTML
 """
 
 import argparse
@@ -44,12 +51,13 @@ VERSION = "7.2"
 PRODUCT = "Syhunt Hybrid"
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.join(REPO_ROOT, "ES")
-OUT_DIR = os.path.abspath(os.path.join(REPO_ROOT, ".."))
-README = os.path.join(ROOT, "README.md")
+OUT_DIR = os.path.abspath(os.path.join(REPO_ROOT, ".."))  # one level above repository
+FILENAME = "Syhunt-Hybrid-Documentation-{code}.pdf"
 
-STRINGS = {
-    "en": {
+# folder name -> language settings
+LANGUAGES = {
+    "EN": {
+        "html_lang": "en",
         "title": "Documentation",
         "subtitle": "User and Integration Guide",
         "version": "Version",
@@ -59,9 +67,9 @@ STRINGS = {
         "of": "of",
         "alerts": {"NOTE": "Note", "TIP": "Tip", "IMPORTANT": "Important",
                    "WARNING": "Warning", "CAUTION": "Caution"},
-        "filename": "Syhunt-Hybrid-{version}-Documentation-EN.pdf",
     },
-    "pt": {
+    "PT": {
+        "html_lang": "pt-BR",
         "title": "Documentação",
         "subtitle": "Guia do Usuário e de Integração",
         "version": "Versão",
@@ -71,9 +79,9 @@ STRINGS = {
         "of": "de",
         "alerts": {"NOTE": "Observação", "TIP": "Dica", "IMPORTANT": "Importante",
                    "WARNING": "Atenção", "CAUTION": "Cuidado"},
-        "filename": "Syhunt-Hybrid-{version}-Documentacao-PT.pdf",
     },
-    "es": {
+    "ES": {
+        "html_lang": "es",
         "title": "Documentación",
         "subtitle": "Guía del Usuario y de Integración",
         "version": "Versión",
@@ -83,7 +91,18 @@ STRINGS = {
         "of": "de",
         "alerts": {"NOTE": "Nota", "TIP": "Consejo", "IMPORTANT": "Importante",
                    "WARNING": "Advertencia", "CAUTION": "Precaución"},
-        "filename": "Syhunt-Hybrid-{version}-Documentacion-ES.pdf",
+    },
+    "JP": {
+        "html_lang": "ja",
+        "title": "ドキュメント",
+        "subtitle": "ユーザーおよび連携ガイド",
+        "version": "バージョン",
+        "generated": "生成日",
+        "contents": "目次",
+        "page": "ページ",
+        "of": "/",
+        "alerts": {"NOTE": "注記", "TIP": "ヒント", "IMPORTANT": "重要",
+                   "WARNING": "警告", "CAUTION": "注意"},
     },
 }
 
@@ -92,18 +111,7 @@ STRINGS = {
 # README parsing
 # --------------------------------------------------------------------------
 
-def detect_language(readme_text):
-    first = readme_text.strip().splitlines()[0].lower() if readme_text.strip() else ""
-    if "documentação" in first or "documentacao" in first:
-        return "pt"
-    if "documentación" in first or "documentacion" in first:
-        return "es"
-    if "ドキュメント" in first:
-        return "ja"
-    return "en"
-
-
-def read_structure(readme_text):
+def read_structure(readme_text, root):
     """Return [(part_title, [relative .md paths])] in README order."""
     parts, seen = [], set()
     current = None
@@ -120,7 +128,7 @@ def read_structure(readme_text):
             path = os.path.normpath(target).replace("\\", "/")
             if path in seen or path.lower() == "readme.md" or path.startswith("images/"):
                 continue
-            if not os.path.isfile(os.path.join(ROOT, path)):
+            if not os.path.isfile(os.path.join(root, path)):
                 print("warning: README links to a missing file: " + path, file=sys.stderr)
                 continue
             if current is None:
@@ -177,6 +185,11 @@ def doc_id(path):
     return re.sub(r"[^a-z0-9]+", "-", path.lower().rsplit(".md", 1)[0]).strip("-")
 
 
+def file_uri(p):
+    p = p.replace("\\", "/")
+    return "file:///" + p if os.name == "nt" else "file://" + p
+
+
 def convert_alerts(body, labels):
     """GitHub '> [!NOTE]' blocks -> styled boxes."""
     def repl(m):
@@ -187,10 +200,10 @@ def convert_alerts(body, labels):
     return re.sub(r"<blockquote>\s*<p>\[!(\w+)\]\s*(?:<br\s*/?>)?\s*", repl, body)
 
 
-def render_doc(path, md, docs, labels):
+def render_doc(path, root, md, docs, labels):
     did = doc_id(path)
     base = os.path.dirname(path)
-    with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+    with open(os.path.join(root, path), encoding="utf-8") as f:
         text = f.read()
     body = md.render(text)
 
@@ -230,8 +243,7 @@ def render_doc(path, md, docs, labels):
         src = html.unescape(m.group(1))
         if re.match(r"^(https?|data|file):", src):
             return m.group(0)
-        p = os.path.normpath(os.path.join(ROOT, base, src))
-        return 'src="%s"' % ("file://" + p.replace("\\", "/") if os.name != "nt" else "file:///" + p.replace("\\", "/"))
+        return 'src="%s"' % file_uri(os.path.normpath(os.path.join(root, base, src)))
     body = re.sub(r'src="([^"]*)"', img, body)
 
     # the page's H1 becomes the document title (one per document)
@@ -256,7 +268,7 @@ CSS = r"""
 @page cover { margin: 0; @top-left { content: none } @top-right { content: none } @bottom-right { content: none } }
 @page toc   { @top-left { content: none } }
 
-html { font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, "Liberation Sans", sans-serif; font-size: 10pt; color: #1f2328; line-height: 1.5; }
+html { font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, "Liberation Sans", "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; font-size: 10pt; color: #1f2328; line-height: 1.5; }
 body { margin: 0; }
 
 /* cover */
@@ -296,7 +308,7 @@ li img, p img { vertical-align: middle; }
 img[src*="icon_"] { width: 14mm; }
 img[src*="micon_"] { width: 6mm; }
 
-code { font-family: "JetBrains Mono", "DejaVu Sans Mono", Consolas, "Liberation Mono", monospace; font-size: 8.6pt;
+code { font-family: "JetBrains Mono", "DejaVu Sans Mono", Consolas, "Liberation Mono", "Noto Sans Mono CJK JP", "MS Gothic", monospace; font-size: 8.6pt;
        background: #f3f4f6; padding: .2mm 1mm; border-radius: 1mm; }
 pre { background: #f6f8fa; border: .5pt solid #d0d7de; border-radius: 1.5mm; padding: 3mm; font-size: 8.4pt;
       white-space: pre-wrap; word-wrap: break-word; line-height: 1.4; }
@@ -328,7 +340,7 @@ def pygments_css():
         return ""
 
 
-def build_html(version, lang, s, md, readme_text, structure):
+def build_html(version, s, root, md, readme_text, structure):
     docs = {p for _, paths in structure for p in paths}
     parts_html, toc_html = [], []
     for pi, (part, paths) in enumerate(structure):
@@ -338,12 +350,12 @@ def build_html(version, lang, s, md, readme_text, structure):
             toc_html.append('<div class="part">%s</div>' % html.escape(part))
         toc_html.append("<ul>")
         for path in paths:
-            did, title, body = render_doc(path, md, docs, s["alerts"])
+            did, title, body = render_doc(path, root, md, docs, s["alerts"])
             parts_html.append('<section class="doc" id="%s">%s</section>' % (did, body))
             toc_html.append('<li><a href="#%s">%s</a></li>' % (did, html.escape(title)))
         toc_html.append("</ul>")
 
-    readme_title = re.sub(r"^#\s*", "", readme_text.strip().splitlines()[0]).strip()
+    readme_title = re.sub(r"^#\s*", "", readme_text.strip().splitlines()[0]).strip() if readme_text.strip() else ""
     today = datetime.date.today().isoformat()
     cover = (
         '<section class="cover">'
@@ -363,7 +375,7 @@ def build_html(version, lang, s, md, readme_text, structure):
     return (
         '<!doctype html><html lang="%s"><head><meta charset="utf-8">'
         "<title>%s %s %s</title><style>%s\n%s</style></head><body>%s%s%s</body></html>"
-    ) % ({'pt': 'pt-BR', 'es': 'es', 'ja': 'ja'}.get(lang, "en"), PRODUCT, version, s["title"], css, pygments_css(),
+    ) % (s["html_lang"], PRODUCT, version, s["title"], css, pygments_css(),
          cover, toc, "\n".join(parts_html))
 
 
@@ -371,30 +383,30 @@ def build_html(version, lang, s, md, readme_text, structure):
 # Rendering
 # --------------------------------------------------------------------------
 
-def render_pdf(html_text, out_path, version, s):
+def render_pdf(html_text, out_path, root, version, s):
     try:
         from weasyprint import HTML
     except (ImportError, OSError) as e:
         print("WeasyPrint not available (%s); trying Playwright/Chromium." % e, file=sys.stderr)
-        return render_with_chromium(html_text, out_path, version, s)
-    HTML(string=html_text, base_url=ROOT).write_pdf(out_path)
+        return render_with_chromium(html_text, out_path, root, version, s)
+    HTML(string=html_text, base_url=root).write_pdf(out_path)
     return True
 
 
-def render_with_chromium(html_text, out_path, version, s):
+def render_with_chromium(html_text, out_path, root, version, s):
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
         sys.exit("Neither WeasyPrint nor Playwright is installed. Run: pip install weasyprint")
     import tempfile
-    tmp = tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, dir=ROOT, encoding="utf-8")
+    tmp = tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, dir=root, encoding="utf-8")
     tmp.write(html_text)
     tmp.close()
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch()
             page = browser.new_page()
-            page.goto("file://" + tmp.name.replace("\\", "/"))
+            page.goto(file_uri(tmp.name))
             page.pdf(path=out_path, format="A4", print_background=True, outline=True,
                      display_header_footer=True,
                      header_template='<div style="font-size:8px;width:100%%;text-align:right;padding-right:18mm;color:#6b7280">%s %s</div>' % (PRODUCT, version),
@@ -408,30 +420,53 @@ def render_with_chromium(html_text, out_path, version, s):
 
 # --------------------------------------------------------------------------
 
+def build(code, version, keep_html, md):
+    s = LANGUAGES[code]
+    root = os.path.join(REPO_ROOT, code)
+    readme = os.path.join(root, "README.md")
+    if not os.path.isfile(readme):
+        print("skipping %s: %s not found" % (code, readme), file=sys.stderr)
+        return False
+
+    with open(readme, encoding="utf-8") as f:
+        readme_text = f.read()
+    structure = read_structure(readme_text, root)
+    count = sum(len(p) for _, p in structure)
+    print("[%s] %d documents in %d sections (version: %s)" % (code, count, len(structure), version))
+
+    html_text = build_html(version, s, root, md, readme_text, structure)
+
+    os.makedirs(OUT_DIR, exist_ok=True)
+    out_path = os.path.join(OUT_DIR, FILENAME.format(code=code))
+    if keep_html:
+        with open(out_path[:-4] + ".html", "w", encoding="utf-8") as f:
+            f.write(html_text)
+    render_pdf(html_text, out_path, root, version, s)
+    print("[%s] PDF written to %s" % (code, out_path))
+    return True
+
+
 def main():
-    ap = argparse.ArgumentParser(description="Build the Syhunt documentation PDF.")
+    ap = argparse.ArgumentParser(description="Build the Syhunt documentation PDFs.")
+    ap.add_argument("languages", nargs="*", metavar="LANG",
+                    help="language folders to build (%s); default: all that exist" % ", ".join(LANGUAGES))
     ap.add_argument("--version", default=VERSION, help="product version shown in the PDF (default: %s)" % VERSION)
     ap.add_argument("--html", action="store_true", help="also save the intermediate HTML next to the PDF")
     args = ap.parse_args()
 
-    with open(README, encoding="utf-8") as f:
-        readme_text = f.read()
-    lang = detect_language(readme_text)
-    s = STRINGS[lang]
-    structure = read_structure(readme_text)
-    count = sum(len(p) for _, p in structure)
-    print("%d documents in %d sections (language: %s, version: %s)" % (count, len(structure), lang, args.version))
+    codes = [c.upper() for c in args.languages]
+    for c in codes:
+        if c not in LANGUAGES:
+            ap.error("unknown language '%s' (choose from %s)" % (c, ", ".join(LANGUAGES)))
+    if not codes:
+        codes = [c for c in LANGUAGES if os.path.isfile(os.path.join(REPO_ROOT, c, "README.md"))]
+        if not codes:
+            sys.exit("No language folders with a README.md found next to this script.")
 
     md = make_renderer()
-    html_text = build_html(args.version, lang, s, md, readme_text, structure)
-
-    os.makedirs(OUT_DIR, exist_ok=True)
-    out_path = os.path.join(OUT_DIR, s["filename"].format(version=args.version))
-    if args.html:
-        with open(out_path[:-4] + ".html", "w", encoding="utf-8") as f:
-            f.write(html_text)
-    render_pdf(html_text, out_path, args.version, s)
-    print("PDF written to " + out_path)
+    built = [c for c in codes if build(c, args.version, args.html, md)]
+    if not built:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
